@@ -10,7 +10,7 @@
 - What can be painted: terrain, biomes, rivers and snow, features, resources, volcanoes, natural wonders, discoveries (caves, ruins and camps, the small stars on the map), the start of each player.
 - Undo, redo, open, save.
 - Is the map fair? Numbers for each start, warnings, and whether it can be exported.
-- Settings of the lobby and the downloads.
+- Settings of the lobby (name, age, speed, timer, mementos, which crises can come, the players) and the downloads.
 
 **Good to know**
 
@@ -18,4 +18,4 @@
 - Some words are only for experts ("score spread", "land 1").
 - Its files are in the repo `civ7-saves`, because it belongs to the save files. Your drawings go here all the same.
 
-**Files:** `today.png`
+**Files:** `today.png`, `today-lobby.jpg` (the right side scrolled down)
