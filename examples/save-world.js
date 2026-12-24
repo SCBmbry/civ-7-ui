@@ -1,0 +1,63 @@
+example("save-world", [
+  {
+    "data": {
+      "any_data": true,
+      "buildings": "BUILDING_LIBRARY, BUILDING_MARKET, BUILDING_TEMPLE, BUILDING_UNIVERSITY",
+      "buildings_count": 4,
+      "cities": "First City of Majapahit, First City of Ming, Second City of Ming",
+      "cities_count": 3,
+      "features": "FEATURE_GULLFOSS, FEATURE_ULURU",
+      "features_count": 2,
+      "file": "AutoSave_0112.Civ7Save",
+      "improvements": "IMPROVEMENT_FARM, IMPROVEMENT_MINE",
+      "improvements_count": 2,
+      "legacies": "LEGACY_PATH_EXPLORATION_CULTURE, LEGACY_PATH_EXPLORATION_SCIENCE",
+      "legacies_count": 2,
+      "resources": "RESOURCE_COCOA, RESOURCE_HORSES, RESOURCE_TEA",
+      "resources_count": 3,
+      "state": "draft",
+      "terrains": "BIOME_GRASSLAND, BIOME_TROPICAL, TERRAIN_FLAT, TERRAIN_HILL, TERRAIN_MOUNTAIN",
+      "terrains_count": 5,
+      "traditions": "TRADITION_CHARISMATIC_LEADER",
+      "traditions_count": 1,
+      "units": "UNIT_CROSSBOWMAN, UNIT_KNIGHT, UNIT_SETTLER",
+      "units_count": 3,
+      "victories": "VICTORY_TRACKER_TREASURE_FLEETS",
+      "victories_count": 1,
+      "wonders": "WONDER_BOROBUDUR, WONDER_NOTRE_DAME, WONDER_PETRA",
+      "wonders_count": 3
+    },
+    "name": "In the middle of a game"
+  },
+  {"data": {"any_data": false, "file": "AutoSave_0112.Civ7Save", "state": "cancelled"}, "name": "Little is known"},
+  {
+    "data": {
+      "any_data": true,
+      "buildings": "",
+      "buildings_count": 0,
+      "cities": "",
+      "cities_count": 0,
+      "features": "",
+      "features_count": 0,
+      "file": "AutoSave_0112.Civ7Save",
+      "improvements": "",
+      "improvements_count": 0,
+      "legacies": "",
+      "legacies_count": 0,
+      "resources": "",
+      "resources_count": 0,
+      "state": "draft",
+      "terrains": "",
+      "terrains_count": 0,
+      "traditions": "",
+      "traditions_count": 0,
+      "units": "",
+      "units_count": 0,
+      "victories": "",
+      "victories_count": 0,
+      "wonders": "",
+      "wonders_count": 0
+    },
+    "name": "An empty world"
+  }
+]);

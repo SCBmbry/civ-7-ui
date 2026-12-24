@@ -1,0 +1,19 @@
+name: Check
+
+on:
+  push:
+  pull_request:
+
+permissions:
+  contents: read
+
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v6
+      - name: Messages, examples and wireframe folders
+        run: node studio/check.js
+      - name: Scripts
+        run: for f in studio/*.js pages/*.js; do node --check "$f"; done

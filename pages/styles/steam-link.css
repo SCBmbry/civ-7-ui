@@ -1,0 +1,48 @@
+/* The page people come back to after linking Steam. */
+
+.linked {
+  --result: #2e8b57;  /* green */
+}
+
+.failed {
+  --result: #b94747;  /* red */
+}
+
+body {
+  font-family: system-ui, -apple-system, sans-serif;
+  background: #0f1419;
+  color: #eef2f7;
+  margin: 0;
+  padding: 32px 16px;
+}
+
+.card {
+  max-width: 520px;
+  margin: 32px auto;
+  background: #19222d;
+  border: 1px solid var(--result);
+  border-radius: 12px;
+  padding: 24px;
+}
+
+h1 {
+  margin: 0 0 12px;
+  font-size: 22px;
+}
+
+p {
+  line-height: 1.5;
+  color: #c8d3df;
+}
+
+.meta {
+  background: #11171f;
+  border-radius: 8px;
+  padding: 12px 14px;
+  margin: 16px 0;
+  font-size: 14px;
+}
+
+code {
+  color: #ffd166;
+}

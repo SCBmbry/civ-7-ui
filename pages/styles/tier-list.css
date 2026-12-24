@@ -1,0 +1,98 @@
+/* Only for the tier list. */
+
+main {
+  max-width: 1120px;
+  margin: 24px auto;
+  padding: 0 16px 48px;
+}
+
+.toolbar {
+  margin-bottom: 16px;
+  display: flex;
+  gap: 10px;
+  align-items: center;
+  flex-wrap: wrap;
+}
+
+.toolbar input[type="search"] {
+  width: 100%;
+  max-width: 420px;
+  padding: 10px 14px;
+  border-radius: 8px;
+  border: 1px solid var(--border);
+  background: var(--card);
+  color: var(--text);
+  font-size: 0.92rem;
+}
+
+.toolbar input[type="search"]:focus {
+  outline: none;
+  border-color: var(--accent);
+}
+
+.sections {
+  display: grid;
+  grid-template-columns: repeat(auto-fit,minmax(320px,1fr));
+  gap: 16px;
+}
+
+.card h2 {
+  margin: 0;
+  padding: 12px 16px;
+  font-size: 1rem;
+  background: var(--raised);
+  border-bottom: 1px solid var(--border);
+  color: var(--accent);
+}
+
+th,
+td {
+  padding: 9px 12px;
+  text-align: left;
+  border-bottom: 1px solid var(--border);
+  font-size: 0.86rem;
+}
+
+th {
+  color: var(--muted);
+  font-size: 0.74rem;
+  text-transform: uppercase;
+}
+
+.tier {
+  display: inline-block;
+  min-width: 24px;
+  text-align: center;
+  padding: 2px 6px;
+  border-radius: 5px;
+  font-weight: 800;
+  font-size: 0.78rem;
+  background: var(--tier-other);
+  color: #fff;
+}
+
+.tier-S {
+  background: var(--accent);
+  color: var(--bg);
+}
+
+.tier-A {
+  background: var(--tier-a);
+  color: #fff;
+}
+
+.tier-B {
+  background: var(--tier-b);
+  color: #fff;
+}
+
+.tier-C {
+  background: var(--tier-c);
+  color: #e2e8f0;
+}
+
+.empty {
+  padding: 20px;
+  color: var(--muted);
+  font-size: 0.9rem;
+}

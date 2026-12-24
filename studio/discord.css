@@ -1,0 +1,68 @@
+/* How Discord looks. Only for the preview: nothing in here changes what players see. */
+.stage {
+  --bg: #313338; --card: #2b2d31; --stripe: #1e1f22; --ink: #dbdee1; --strong: #f2f3f5; --mute: #949ba4; --link: #00a8fc;
+  --code: #1e1f22; --menu: #1e1f22; --list: #2b2d31; --mention: #c9cdfb; --mention-bg: #5865f24d;
+  background: var(--bg);
+  color: var(--ink);
+}
+.stage.light {
+  --bg: #fff; --card: #f2f3f5; --stripe: #d0d3d8; --ink: #313338; --strong: #060607; --mute: #5c5e66; --link: #006ce7;
+  --code: #e3e5e8; --menu: #ebedef; --list: #fff; --mention: #4752c4; --mention-bg: #5865f226;
+}
+
+.dc { display: flex; gap: 16px; font: 400 16px/1.375 "gg sans", "Noto Sans", "Helvetica Neue", Helvetica, Arial, sans-serif; text-align: left; overflow-wrap: anywhere; }
+.dc-avatar { flex: none; width: 40px; height: 40px; border-radius: 50%; background: #7a5c1e; color: #fbe7b0; font: 600 13px/40px Georgia, serif; text-align: center; letter-spacing: .04em; }
+.dc-main { flex: 1; min-width: 0; }
+.dc-head { display: flex; align-items: baseline; gap: 6px; }
+.dc-name { color: var(--strong); font-weight: 500; }
+.dc-app { align-self: center; padding: 1px 5px; border-radius: 4px; background: #5865f2; color: #fff; font-size: 10px; font-weight: 600; line-height: 1.3; }
+.dc-when { color: var(--mute); font-size: 12px; }
+
+.dc-card { display: grid; box-sizing: border-box; width: fit-content; max-width: 520px; margin-top: 4px; padding: 8px 16px 16px 12px; border-left: 4px solid var(--stripe); border-radius: 4px; background: var(--card); font-size: 14px; line-height: 18px; }
+.dc-card.wide { max-width: 432px; }
+.dc-title { margin-top: 8px; color: var(--strong); font-size: 16px; font-weight: 600; line-height: 22px; }
+.dc-text { margin-top: 8px; }
+.dc-blocks { display: grid; grid-template-columns: repeat(12, 1fr); gap: 8px; margin-top: 8px; }
+.dc-block { min-width: 0; }
+.dc-block-title { min-height: 18px; margin-bottom: 2px; color: var(--strong); font-weight: 600; }
+.dc-image { display: block; width: 100%; margin-top: 16px; border-radius: 4px; }
+.dc-footer { margin-top: 8px; color: var(--ink); font-size: 12px; font-weight: 500; line-height: 16px; }
+
+.dc strong { font-weight: 700; }
+.dc a { color: var(--link); text-decoration: none; }
+.dc code { padding: 0 4px; border-radius: 4px; background: var(--code); font: .85em/1.3 Consolas, "Andale Mono", "Courier New", monospace; white-space: pre-wrap; }
+.dc pre { margin: 6px 0 0; padding: 8px; border-radius: 4px; background: var(--code); font: .85em/1.3 Consolas, "Andale Mono", "Courier New", monospace; white-space: pre-wrap; }
+.dc-h1, .dc-h2, .dc-h3 { margin: 8px 0; color: var(--strong); font-weight: 700; line-height: 1.375; }
+.dc-h1 { font-size: 24px; }
+.dc-h2 { font-size: 20px; }
+.dc-h3 { font-size: 16px; }
+.dc-hsmall { color: var(--mute); font-size: 13px; }
+.dc-quote { padding-left: 12px; border-left: 4px solid color-mix(in srgb, var(--mute) 50%, transparent); }
+.dc-item { display: list-item; list-style: disc; }
+.dc-mention { padding: 0 2px; border-radius: 3px; background: var(--mention-bg); color: var(--mention); font-weight: 500; }
+.dc-time { padding: 0 2px; border-radius: 3px; background: color-mix(in srgb, var(--mute) 20%, transparent); }
+.dc-spoiler { border-radius: 4px; background: var(--code); }
+
+.dc-row { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 8px; }
+.dc-button { display: inline-flex; align-items: center; justify-content: center; gap: 6px; box-sizing: border-box; min-height: 32px; padding: 4px 16px; border-radius: 8px; background: #4e5058; color: #fff; font-size: 14px; font-weight: 500; line-height: 16px; }
+.dc-button.blue { background: #5865f2; }
+.dc-button.green { background: #248046; }
+.dc-button.red { background: #da373c; }
+.stage.light .dc-button:is(.gray, .link) { background: #e3e5e8; color: #313338; }
+.dc-button.premium { background: linear-gradient(100deg, #6a5cf2, #b23fd8); }
+.dc-button.disabled, .dc-menu.disabled { opacity: .5; }
+.dc-icon { font-size: 16px; line-height: 1; }
+.dc-menu { flex: 0 1 400px; min-width: 0; }
+.dc-menu-head { display: flex; align-items: center; gap: 8px; box-sizing: border-box; min-height: 40px; padding: 8px 12px; border-radius: 8px; background: var(--menu); }
+.dc-menu-text { flex: 1; min-width: 0; overflow: hidden; color: var(--mute); text-overflow: ellipsis; white-space: nowrap; }
+.dc-menu-text.chosen { color: var(--ink); }
+.dc-arrow { width: 7px; height: 7px; margin: -4px 4px 0; border: solid var(--ink); border-width: 0 2px 2px 0; transform: rotate(45deg); }
+.dc-options { max-height: 300px; margin-top: 4px; overflow: auto; border: 1px solid var(--stripe); border-radius: 8px; background: var(--list); }
+.dc-option { padding: 8px 12px; font-size: 14px; line-height: 18px; }
+.dc-option.chosen { background: color-mix(in srgb, var(--mute) 25%, transparent); }
+.dc-option-text { color: var(--strong); font-weight: 500; }
+.dc-option-hint { color: var(--mute); }
+
+/* Phones: narrower, and blocks are never side by side. */
+.dc.phone { gap: 12px; }
+.dc.phone .dc-menu { flex-basis: 100%; }

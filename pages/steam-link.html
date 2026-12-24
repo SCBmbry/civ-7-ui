@@ -1,0 +1,25 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>{title} — Civ VII Match Bot</title>
+  <link rel="stylesheet" href="styles/steam-link.css">
+  <script src="fill.js"></script>
+</head>
+<body class="{result}">
+  <div class="card">
+    <h1>{heading}</h1>
+    <p>{message}</p>
+    <div data-if="steam_id">
+      <div class="meta">
+        <div><strong>Steam Name:</strong> {steam_name}</div>
+        <div><strong>SteamID64:</strong> <code>{steam_id}</code></div>
+        <div><strong>Status:</strong> {status}</div>
+        <div data-if="match_id"><strong>Lobby / Match:</strong> <code>{match_id}</code></div>
+      </div>
+      <p>You can close this tab and return to Discord.</p>
+    </div>
+  </div>
+</body>
+</html>

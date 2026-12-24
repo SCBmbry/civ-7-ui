@@ -1,0 +1,55 @@
+// What index.html shows, in this order. "node studio/check.js --fix" adds new files at the end.
+list({
+  "messages": [
+    "match-lobby",
+    "match",
+    "match-notes",
+    "match-cancelled",
+    "match-missing",
+    "free-plan-line",
+    "draft-ban",
+    "draft-pick",
+    "age-ban",
+    "age-pick",
+    "lobby-setup",
+    "map-preview",
+    "map-editor-link",
+    "queue",
+    "tournament",
+    "rating-update",
+    "leaderboard",
+    "profile",
+    "tier-list",
+    "rating-settings",
+    "steam-link",
+    "steam-account",
+    "save-overview",
+    "save-controls",
+    "save-notes",
+    "save-edited",
+    "save-players",
+    "save-turn",
+    "save-curves",
+    "save-world",
+    "save-minors",
+    "save-rules",
+    "save-state",
+    "save-search",
+    "save-raw",
+    "roster",
+    "roster-update",
+    "memento-guide",
+    "plan",
+    "upgrade"
+  ],
+  "pages": [
+    "leaderboard",
+    "tier-list",
+    "overlay",
+    "steam-link"
+  ],
+  "pictures": [
+    "lobby-card",
+    "map-editor"
+  ]
+});

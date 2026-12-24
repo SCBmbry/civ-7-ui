@@ -1,0 +1,62 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Civ VII Match Bot — Public Anonymized Leaderboard</title>
+  <link rel="stylesheet" href="styles/tokens.css">
+  <link rel="stylesheet" href="styles/site.css">
+  <link rel="stylesheet" href="styles/leaderboard.css">
+  <script src="fill.js"></script>
+</head>
+<body data-from="/api/leaderboard">
+  <header>
+    <div class="brand">
+      <h1>Civ VII Match Bot — Anonymized Leaderboard</h1>
+      <p>Cross-server OpenSkill &amp; TrueSkill competitive standings</p>
+    </div>
+    <nav>
+      <a class="nav-link active" href="leaderboard.html">Leaderboard</a>
+      <a class="nav-link" href="tier-list.html">Meta Tier List</a>
+      <a class="cta" data-if="invite_url" href="{invite_url}" target="_blank" rel="noopener">Invite Bot to Discord</a>
+    </nav>
+  </header>
+
+  <main>
+    <div class="stats-grid">
+      <div class="stat-card"><div class="label">Rated Players</div><div class="value">{totals.players}</div></div>
+      <div class="stat-card"><div class="label">Bo3 1v1 Matches</div><div class="value">{totals.bo3_matches}</div></div>
+      <div class="stat-card"><div class="label">Multi-Standing FFA</div><div class="value">{totals.ffa_matches}</div></div>
+      <div class="stat-card"><div class="label">Parsed Saves</div><div class="value">{totals.save_uploads}</div></div>
+    </div>
+
+    <div class="card">
+      <table data-if="entries">
+        <thead>
+          <tr><th>Rank</th><th>Player (Anonymized)</th><th>MMR</th><th>Ordinal</th><th>μ / σ</th><th>1v1 W-L</th><th>FFA 1st / Played</th></tr>
+        </thead>
+        <tbody>
+          <tr data-each="entries">
+            <td class="rank">#{rank}</td>
+            <td><code>{player_alias}</code></td>
+            <td><strong>{mmr:0}</strong></td>
+            <td>{ordinal:2}</td>
+            <td>{mu:2} / {sigma:2}</td>
+            <td>{wins}-{losses}</td>
+            <td>{ffa_firsts} / {ffa_played}</td>
+          </tr>
+        </tbody>
+      </table>
+      <div class="empty" data-unless="entries">No ranked Civilization VII matches recorded yet. Spin up your first free lobby in Discord!</div>
+    </div>
+
+    <div class="funnel">
+      <div>
+        <strong>Run automated Civ VII drafts, map vetoes, and OpenSkill leaderboards in your Discord server.</strong>
+        <div class="small">Lobbies, drafts, and basic match tracking are 100% free forever. Upgrade for deep save telemetry, automated brackets, or league/streamer retainers.</div>
+      </div>
+      <a class="cta" data-if="invite_url" href="{invite_url}" target="_blank" rel="noopener">Add to Your Server</a>
+    </div>
+  </main>
+</body>
+</html>

@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <title>OBS Overlay — {match_id}</title>
+  <link rel="stylesheet" href="styles/overlay.css">
+  <script src="fill.js"></script>
+</head>
+<body data-from="/api{address}" data-every="5" style="--brand: {accent_color_hex}">
+  <div class="hud">
+    <div class="top">
+      <span class="brand">{brand_title}</span>
+      <span class="phase">Game {current_game}/{best_of} • {current_map|—} • {phase_label}</span>
+    </div>
+    <div class="scoreline">
+      <div class="player">
+        <div class="pname">Player A ({player_a})</div>
+        <div class="ppick">Leader: {leader_a|—} • Civ: {civ_a|—}</div>
+        <div class="ppick">Mementos: {mementos_a|—}</div>
+        <div class="ppick" data-if="ban_leader_on_a">Banned on A: {ban_leader_on_a}</div>
+      </div>
+      <div class="score">{wins_a} — {wins_b}</div>
+      <div class="player right">
+        <div class="pname">Player B ({player_b})</div>
+        <div class="ppick">Leader: {leader_b|—} • Civ: {civ_b|—}</div>
+        <div class="ppick">Mementos: {mementos_b|—}</div>
+        <div class="ppick" data-if="ban_leader_on_b">Banned on B: {ban_leader_on_b}</div>
+      </div>
+    </div>
+    <div class="meta">
+      <span>Match: {match_id}</span>
+      <span data-if="exploration_civ_a or exploration_civ_b">Exploration: {exploration_civ_a|—} vs {exploration_civ_b|—}</span>
+      <span data-if="modern_civ_a or modern_civ_b">Modern: {modern_civ_a|—} vs {modern_civ_b|—}</span>
+    </div>
+  </div>
+</body>
+</html>

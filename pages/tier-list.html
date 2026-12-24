@@ -1,0 +1,139 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Civ VII Meta-Tier List &amp; Draft Analytics</title>
+  <link rel="stylesheet" href="styles/tokens.css">
+  <link rel="stylesheet" href="styles/site.css">
+  <link rel="stylesheet" href="styles/tier-list.css">
+  <script src="fill.js"></script>
+  <script src="search.js"></script>
+</head>
+<body data-from="/api/meta">
+  <header>
+    <div class="brand">
+      <h1>Civ VII Live Meta-Tier Analytics</h1>
+      <p>Anonymized S/A/B/C win-rate &amp; ban-contest rates across {analytics.total_matches} matches ({analytics.completed_games} games)</p>
+    </div>
+    <nav>
+      <a class="nav-link" href="leaderboard.html">Leaderboard</a>
+      <a class="nav-link active" href="tier-list.html">Meta Tier List</a>
+      <a class="cta" data-if="invite_url" href="{invite_url}" target="_blank" rel="noopener">Invite Bot to Discord</a>
+    </nav>
+  </header>
+
+  <main>
+    <div class="toolbar">
+      <input type="search" data-search=".sections tbody tr" list="names" placeholder="Filter leaders, civs, or mementos..." aria-label="Filter leaders, civs, or mementos">
+      <datalist id="names">
+        <option data-each="analytics.leaders" value="{name}"></option>
+        <option data-each="analytics.antiquity_civs" value="{name}"></option>
+        <option data-each="analytics.exploration_civs" value="{name}"></option>
+        <option data-each="analytics.modern_civs" value="{name}"></option>
+        <option data-each="analytics.mementos" value="{name}"></option>
+      </datalist>
+    </div>
+
+    <div class="sections">
+      <div class="card">
+        <h2>Leaders Meta Tiers</h2>
+        <table data-if="analytics.leaders">
+          <thead><tr><th>Tier</th><th>Leader</th><th>Win Rate</th><th>W / P</th><th>Bans</th><th>Contest</th></tr></thead>
+          <tbody>
+            <tr data-each="analytics.leaders" data-name="{name}">
+              <td><span class="tier tier-{tier}">{tier}</span></td>
+              <td>{name}</td>
+              <td><strong>{win_rate:1}%</strong></td>
+              <td>{wins}/{picks}</td>
+              <td>{bans}</td>
+              <td>{contest_rate:1}%</td>
+            </tr>
+          </tbody>
+        </table>
+        <div class="empty" data-unless="analytics.leaders">No completed leader data yet.</div>
+      </div>
+
+      <div class="card">
+        <h2>Antiquity Civilizations</h2>
+        <table data-if="analytics.antiquity_civs">
+          <thead><tr><th>Tier</th><th>Civ</th><th>Win Rate</th><th>W / P</th><th>Bans</th><th>Contest</th></tr></thead>
+          <tbody>
+            <tr data-each="analytics.antiquity_civs" data-name="{name}">
+              <td><span class="tier tier-{tier}">{tier}</span></td>
+              <td>{name}</td>
+              <td><strong>{win_rate:1}%</strong></td>
+              <td>{wins}/{picks}</td>
+              <td>{bans}</td>
+              <td>{contest_rate:1}%</td>
+            </tr>
+          </tbody>
+        </table>
+        <div class="empty" data-unless="analytics.antiquity_civs">No completed Antiquity civ data yet.</div>
+      </div>
+
+      <div class="card">
+        <h2>Exploration Civilizations</h2>
+        <table data-if="analytics.exploration_civs">
+          <thead><tr><th>Tier</th><th>Civ</th><th>Win Rate</th><th>W / P</th><th>Bans</th><th>Contest</th></tr></thead>
+          <tbody>
+            <tr data-each="analytics.exploration_civs" data-name="{name}">
+              <td><span class="tier tier-{tier}">{tier}</span></td>
+              <td>{name}</td>
+              <td><strong>{win_rate:1}%</strong></td>
+              <td>{wins}/{picks}</td>
+              <td>{bans}</td>
+              <td>{contest_rate:1}%</td>
+            </tr>
+          </tbody>
+        </table>
+        <div class="empty" data-unless="analytics.exploration_civs">No completed Exploration civ data yet.</div>
+      </div>
+
+      <div class="card">
+        <h2>Modern Civilizations</h2>
+        <table data-if="analytics.modern_civs">
+          <thead><tr><th>Tier</th><th>Civ</th><th>Win Rate</th><th>W / P</th><th>Bans</th><th>Contest</th></tr></thead>
+          <tbody>
+            <tr data-each="analytics.modern_civs" data-name="{name}">
+              <td><span class="tier tier-{tier}">{tier}</span></td>
+              <td>{name}</td>
+              <td><strong>{win_rate:1}%</strong></td>
+              <td>{wins}/{picks}</td>
+              <td>{bans}</td>
+              <td>{contest_rate:1}%</td>
+            </tr>
+          </tbody>
+        </table>
+        <div class="empty" data-unless="analytics.modern_civs">No completed Modern civ data yet.</div>
+      </div>
+
+      <div class="card">
+        <h2>Top Mementos</h2>
+        <table data-if="analytics.mementos">
+          <thead><tr><th>Tier</th><th>Memento</th><th>Win Rate</th><th>W / P</th><th>Bans</th><th>Contest</th></tr></thead>
+          <tbody>
+            <tr data-each="analytics.mementos" data-name="{name}">
+              <td><span class="tier tier-{tier}">{tier}</span></td>
+              <td>{name}</td>
+              <td><strong>{win_rate:1}%</strong></td>
+              <td>{wins}/{picks}</td>
+              <td>{bans}</td>
+              <td>{contest_rate:1}%</td>
+            </tr>
+          </tbody>
+        </table>
+        <div class="empty" data-unless="analytics.mementos">No completed memento data yet.</div>
+      </div>
+    </div>
+
+    <div class="funnel">
+      <div>
+        <strong>Bring Civ VII save-verified drafts &amp; meta tracking to your community.</strong>
+        <div class="small">Instant Bo3 &amp; FFA lobbies, automatic save verification, and OBS overlays for leagues &amp; creators.</div>
+      </div>
+      <a class="cta" data-if="invite_url" href="{invite_url}" target="_blank" rel="noopener">Invite Bot to Discord</a>
+    </div>
+  </main>
+</body>
+</html>

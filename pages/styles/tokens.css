@@ -1,0 +1,16 @@
+/* The colors of the leaderboard and the tier list. Change one here and both pages follow. */
+
+:root {
+  --bg: #0d131a;          /* page */
+  --card: #16202b;        /* cards, tables, search box */
+  --raised: #121b26;      /* header, table headings, the note at the end */
+  --border: #273749;      /* every line */
+  --text: #eef2f6;        /* normal text */
+  --muted: #9fb0c3;       /* labels, small print */
+  --accent: #d4af37;      /* gold: titles, ranks, main button */
+
+  --tier-a: #2e8b57;      /* green; tier S is gold */
+  --tier-b: #2b6cb0;      /* blue */
+  --tier-c: #4a5568;      /* gray */
+  --tier-other: #253547;  /* not rated yet */
+}
