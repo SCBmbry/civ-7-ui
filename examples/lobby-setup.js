@@ -4,14 +4,14 @@ example("lobby-setup", [
       "age": "Antiquity",
       "age_tag": "AGE_ANTIQUITY",
       "code": "E60461",
-      "custom_map": false,
-      "file": "civ7-winter-final-game1.Civ7Cfg",
+      "custom_map": true,
+      "file": "civ7-winter-final-game1-turn0.Civ7Save",
       "game": "series",
       "game_id": "27318900-FDB6-7C5A-E604-610E299716F8",
       "game_number": 1,
       "game_seed": 2109111386,
-      "how_to_load": "config",
-      "landmasses": 2,
+      "how_to_load": "save",
+      "landmasses": 1,
       "lobby_name": "Civ7 winter-final G1 [E60461]",
       "map": "Conts",
       "map_name": "",
@@ -23,10 +23,10 @@ example("lobby-setup", [
       "note": "",
       "occasion": "setup",
       "ready": false,
-      "sea": "split",
+      "sea": "connected",
       "seed_tries": 0,
-      "seeds_in_save": false,
-      "size": "Tiny (Up to 4 Players)",
+      "seeds_in_save": true,
+      "size": "Tiny (60x38, same landmass)",
       "size_tag": "MAPSIZE_TINY",
       "slots": [
         {
@@ -74,21 +74,20 @@ example("lobby-setup", [
       ],
       "speed": "Online",
       "speed_tag": "GAMESPEED_ONLINE",
-      "split": "1/1",
+      "split": "2",
       "state": "draft",
       "steps": [
         {
           "number": 1,
-          "step": "Load `civ7-winter-final-game1.Civ7Cfg` **twice** in Multiplayer -> Create Game -> Load Configuration before clicking Host Lobby (1st load switches map size; 2nd load locks exact 2-player slot count without extra AI)."
+          "step": "1v1 on Conts uses the non-resized Tiny (60x38, same landmass) map with both players spawned on the same landmass. Host it from `civ7-winter-final-game1-turn0.Civ7Save`: put it in `Saves/Multi/`, then Multiplayer -> Load Game. Don't host from the `.Civ7Cfg`: Civ VII would split players across Deep Ocean."
         },
         {"number": 2, "step": "Host (<@Ann>) hosts the Private Multiplayer lobby named \"Civ7 winter-final G1 [E60461]\" (Join Code: E60461)."},
         {
           "number": 3,
-          "step": "Verify Map: Conts (continents-voronoi.js) • Map Size: Tiny (Up to 4 Players) • Game Speed: Online • Age: Antiquity • Turn Timer: Dynamic (Competitive Standard)."
+          "step": "Verify Map: Conts (continents-voronoi.js) • Map Size: Tiny (Up to 4 Players) • Game Speed: Online • Age: Antiquity • Crises: no Antiquity plague • Turn Timer: Dynamic (Competitive Standard)."
         },
-        {"number": 4, "step": "Verify deterministic seeds in Advanced Setup -> Map Seed: 657557760 | Game Seed: 2109111386."},
-        {"number": 5, "step": "Antiquity Sea Check: Players split across 2 landmass groups separated by Deep Ocean (Conts)."},
-        {"number": 6, "step": "Finish Pregame Bans to populate every player's locked Leader and Game-Start Civilization."}
+        {"number": 4, "step": "Finish Pregame Bans to populate every player's locked Leader and Game-Start Civilization."},
+        {"number": 5, "step": "Antiquity Sea Check (custom map): Connected (all 2 players start on one landmass)."}
       ],
       "time_tested": false,
       "timer": "Dynamic (Competitive Standard)",
@@ -101,14 +100,14 @@ example("lobby-setup", [
       "age": "Antiquity",
       "age_tag": "AGE_ANTIQUITY",
       "code": "E60461",
-      "custom_map": false,
-      "file": "civ7-winter-final-game1.Civ7Cfg",
+      "custom_map": true,
+      "file": "civ7-winter-final-game1-turn0.Civ7Save",
       "game": "series",
       "game_id": "27318900-FDB6-7C5A-E604-610E299716F8",
       "game_number": 1,
       "game_seed": 2109111386,
-      "how_to_load": "config",
-      "landmasses": 2,
+      "how_to_load": "save",
+      "landmasses": 1,
       "lobby_name": "Civ7 winter-final G1 [E60461]",
       "map": "Conts",
       "map_name": "",
@@ -120,10 +119,10 @@ example("lobby-setup", [
       "note": "",
       "occasion": "setup",
       "ready": true,
-      "sea": "split",
+      "sea": "connected",
       "seed_tries": 0,
-      "seeds_in_save": false,
-      "size": "Tiny (Up to 4 Players)",
+      "seeds_in_save": true,
+      "size": "Tiny (60x38, same landmass)",
       "size_tag": "MAPSIZE_TINY",
       "slots": [
         {
@@ -181,25 +180,24 @@ example("lobby-setup", [
       ],
       "speed": "Online",
       "speed_tag": "GAMESPEED_ONLINE",
-      "split": "1/1",
+      "split": "2",
       "state": "play",
       "steps": [
         {
           "number": 1,
-          "step": "Load `civ7-winter-final-game1.Civ7Cfg` **twice** in Multiplayer -> Create Game -> Load Configuration before clicking Host Lobby (1st load switches map size; 2nd load locks exact 2-player slot count without extra AI)."
+          "step": "1v1 on Conts uses the non-resized Tiny (60x38, same landmass) map with both players spawned on the same landmass. Host it from `civ7-winter-final-game1-turn0.Civ7Save`: put it in `Saves/Multi/`, then Multiplayer -> Load Game. Don't host from the `.Civ7Cfg`: Civ VII would split players across Deep Ocean."
         },
         {"number": 2, "step": "Host (<@Ann>) hosts the Private Multiplayer lobby named \"Civ7 winter-final G1 [E60461]\" (Join Code: E60461)."},
         {
           "number": 3,
-          "step": "Verify Map: Conts (continents-voronoi.js) • Map Size: Tiny (Up to 4 Players) • Game Speed: Online • Age: Antiquity • Turn Timer: Dynamic (Competitive Standard)."
+          "step": "Verify Map: Conts (continents-voronoi.js) • Map Size: Tiny (Up to 4 Players) • Game Speed: Online • Age: Antiquity • Crises: no Antiquity plague • Turn Timer: Dynamic (Competitive Standard)."
         },
-        {"number": 4, "step": "Verify deterministic seeds in Advanced Setup -> Map Seed: 657557760 | Game Seed: 2109111386."},
-        {"number": 5, "step": "Antiquity Sea Check: Players split across 2 landmass groups separated by Deep Ocean (Conts)."},
         {
-          "number": 6,
+          "number": 4,
           "step": "Slot 1 (<@Ann>): Trung Trac + Heian (LEADER_TRUNG_TRAC / CIVILIZATION_HEIAN) • Mementos: All-T'oqapu Tunic / Altar Set • Steam: AnnTheGreat (76561190000000001)."
         },
-        {"number": 7, "step": "Slot 2 (<@Ben>): Friedrich, Oblique + Silla (LEADER_FRIEDRICH / CIVILIZATION_SILLA) • Mementos: All-T'oqapu Tunic / Altar Set."}
+        {"number": 5, "step": "Slot 2 (<@Ben>): Friedrich, Oblique + Silla (LEADER_FRIEDRICH / CIVILIZATION_SILLA) • Mementos: All-T'oqapu Tunic / Altar Set."},
+        {"number": 6, "step": "Antiquity Sea Check (custom map): Connected (all 2 players start on one landmass)."}
       ],
       "time_tested": false,
       "timer": "Dynamic (Competitive Standard)",
@@ -212,14 +210,14 @@ example("lobby-setup", [
       "age": "Antiquity",
       "age_tag": "AGE_ANTIQUITY",
       "code": "E60461",
-      "custom_map": false,
-      "file": "civ7-winter-final-game1.Civ7Cfg",
+      "custom_map": true,
+      "file": "civ7-winter-final-game1-turn0.Civ7Save",
       "game": "series",
       "game_id": "27318900-FDB6-7C5A-E604-610E299716F8",
       "game_number": 1,
       "game_seed": 2109111386,
-      "how_to_load": "config",
-      "landmasses": 2,
+      "how_to_load": "save",
+      "landmasses": 1,
       "lobby_name": "Civ7 winter-final G1 [E60461]",
       "map": "Conts",
       "map_name": "",
@@ -231,10 +229,10 @@ example("lobby-setup", [
       "note": "",
       "occasion": "new_save",
       "ready": true,
-      "sea": "split",
+      "sea": "connected",
       "seed_tries": 0,
-      "seeds_in_save": false,
-      "size": "Tiny (Up to 4 Players)",
+      "seeds_in_save": true,
+      "size": "Tiny (60x38, same landmass)",
       "size_tag": "MAPSIZE_TINY",
       "slots": [
         {
@@ -292,25 +290,24 @@ example("lobby-setup", [
       ],
       "speed": "Online",
       "speed_tag": "GAMESPEED_ONLINE",
-      "split": "1/1",
+      "split": "2",
       "state": "play",
       "steps": [
         {
           "number": 1,
-          "step": "Load `civ7-winter-final-game1.Civ7Cfg` **twice** in Multiplayer -> Create Game -> Load Configuration before clicking Host Lobby (1st load switches map size; 2nd load locks exact 2-player slot count without extra AI)."
+          "step": "1v1 on Conts uses the non-resized Tiny (60x38, same landmass) map with both players spawned on the same landmass. Host it from `civ7-winter-final-game1-turn0.Civ7Save`: put it in `Saves/Multi/`, then Multiplayer -> Load Game. Don't host from the `.Civ7Cfg`: Civ VII would split players across Deep Ocean."
         },
         {"number": 2, "step": "Host (<@Ann>) hosts the Private Multiplayer lobby named \"Civ7 winter-final G1 [E60461]\" (Join Code: E60461)."},
         {
           "number": 3,
-          "step": "Verify Map: Conts (continents-voronoi.js) • Map Size: Tiny (Up to 4 Players) • Game Speed: Online • Age: Antiquity • Turn Timer: Dynamic (Competitive Standard)."
+          "step": "Verify Map: Conts (continents-voronoi.js) • Map Size: Tiny (Up to 4 Players) • Game Speed: Online • Age: Antiquity • Crises: no Antiquity plague • Turn Timer: Dynamic (Competitive Standard)."
         },
-        {"number": 4, "step": "Verify deterministic seeds in Advanced Setup -> Map Seed: 657557760 | Game Seed: 2109111386."},
-        {"number": 5, "step": "Antiquity Sea Check: Players split across 2 landmass groups separated by Deep Ocean (Conts)."},
         {
-          "number": 6,
+          "number": 4,
           "step": "Slot 1 (<@Ann>): Trung Trac + Heian (LEADER_TRUNG_TRAC / CIVILIZATION_HEIAN) • Mementos: All-T'oqapu Tunic / Altar Set • Steam: AnnTheGreat (76561190000000001)."
         },
-        {"number": 7, "step": "Slot 2 (<@Ben>): Friedrich, Oblique + Silla (LEADER_FRIEDRICH / CIVILIZATION_SILLA) • Mementos: All-T'oqapu Tunic / Altar Set."}
+        {"number": 5, "step": "Slot 2 (<@Ben>): Friedrich, Oblique + Silla (LEADER_FRIEDRICH / CIVILIZATION_SILLA) • Mementos: All-T'oqapu Tunic / Altar Set."},
+        {"number": 6, "step": "Antiquity Sea Check (custom map): Connected (all 2 players start on one landmass)."}
       ],
       "time_tested": false,
       "timer": "Dynamic (Competitive Standard)",
@@ -323,14 +320,14 @@ example("lobby-setup", [
       "age": "Antiquity",
       "age_tag": "AGE_ANTIQUITY",
       "code": "E60461",
-      "custom_map": false,
-      "file": "civ7-winter-final-game1.Civ7Cfg",
+      "custom_map": true,
+      "file": "civ7-winter-final-game1-turn0.Civ7Save",
       "game": "series",
       "game_id": "27318900-FDB6-7C5A-E604-610E299716F8",
       "game_number": 1,
       "game_seed": 2109111386,
-      "how_to_load": "config",
-      "landmasses": 2,
+      "how_to_load": "save",
+      "landmasses": 1,
       "lobby_name": "Civ7 winter-final G1 [E60461]",
       "map": "Conts",
       "map_name": "",
@@ -342,10 +339,10 @@ example("lobby-setup", [
       "note": "",
       "occasion": "changed_save",
       "ready": true,
-      "sea": "split",
+      "sea": "connected",
       "seed_tries": 0,
-      "seeds_in_save": false,
-      "size": "Tiny (Up to 4 Players)",
+      "seeds_in_save": true,
+      "size": "Tiny (60x38, same landmass)",
       "size_tag": "MAPSIZE_TINY",
       "slots": [
         {
@@ -403,25 +400,24 @@ example("lobby-setup", [
       ],
       "speed": "Online",
       "speed_tag": "GAMESPEED_ONLINE",
-      "split": "1/1",
+      "split": "2",
       "state": "play",
       "steps": [
         {
           "number": 1,
-          "step": "Load `civ7-winter-final-game1.Civ7Cfg` **twice** in Multiplayer -> Create Game -> Load Configuration before clicking Host Lobby (1st load switches map size; 2nd load locks exact 2-player slot count without extra AI)."
+          "step": "1v1 on Conts uses the non-resized Tiny (60x38, same landmass) map with both players spawned on the same landmass. Host it from `civ7-winter-final-game1-turn0.Civ7Save`: put it in `Saves/Multi/`, then Multiplayer -> Load Game. Don't host from the `.Civ7Cfg`: Civ VII would split players across Deep Ocean."
         },
         {"number": 2, "step": "Host (<@Ann>) hosts the Private Multiplayer lobby named \"Civ7 winter-final G1 [E60461]\" (Join Code: E60461)."},
         {
           "number": 3,
-          "step": "Verify Map: Conts (continents-voronoi.js) • Map Size: Tiny (Up to 4 Players) • Game Speed: Online • Age: Antiquity • Turn Timer: Dynamic (Competitive Standard)."
+          "step": "Verify Map: Conts (continents-voronoi.js) • Map Size: Tiny (Up to 4 Players) • Game Speed: Online • Age: Antiquity • Crises: no Antiquity plague • Turn Timer: Dynamic (Competitive Standard)."
         },
-        {"number": 4, "step": "Verify deterministic seeds in Advanced Setup -> Map Seed: 657557760 | Game Seed: 2109111386."},
-        {"number": 5, "step": "Antiquity Sea Check: Players split across 2 landmass groups separated by Deep Ocean (Conts)."},
         {
-          "number": 6,
+          "number": 4,
           "step": "Slot 1 (<@Ann>): Trung Trac + Heian (LEADER_TRUNG_TRAC / CIVILIZATION_HEIAN) • Mementos: All-T'oqapu Tunic / Altar Set • Steam: AnnTheGreat (76561190000000001)."
         },
-        {"number": 7, "step": "Slot 2 (<@Ben>): Friedrich, Oblique + Silla (LEADER_FRIEDRICH / CIVILIZATION_SILLA) • Mementos: All-T'oqapu Tunic / Altar Set."}
+        {"number": 5, "step": "Slot 2 (<@Ben>): Friedrich, Oblique + Silla (LEADER_FRIEDRICH / CIVILIZATION_SILLA) • Mementos: All-T'oqapu Tunic / Altar Set."},
+        {"number": 6, "step": "Antiquity Sea Check (custom map): Connected (all 2 players start on one landmass)."}
       ],
       "time_tested": false,
       "timer": "Dynamic (Competitive Standard)",
@@ -434,13 +430,13 @@ example("lobby-setup", [
       "age": "Antiquity",
       "age_tag": "AGE_ANTIQUITY",
       "code": "E60461",
-      "custom_map": false,
+      "custom_map": true,
       "file": "civ7-winter-final-turn0.Civ7Save",
       "game": "custom",
       "game_id": "27318900-FDB6-7C5A-E604-610E299716F8",
       "game_number": 1,
       "game_seed": 2109111386,
-      "how_to_load": "lakes",
+      "how_to_load": "save",
       "landmasses": 2,
       "lobby_name": "Civ7 winter-final G1 [E60461]",
       "map": "Lakes",
@@ -456,7 +452,7 @@ example("lobby-setup", [
       "sea": "even_split",
       "seed_tries": 0,
       "seeds_in_save": true,
-      "size": "Tiny (Up to 4 Players)",
+      "size": "Tiny (60x38, same landmass)",
       "size_tag": "MAPSIZE_TINY",
       "slots": [
         {
@@ -509,20 +505,19 @@ example("lobby-setup", [
       "steps": [
         {
           "number": 1,
-          "step": "Load `civ7-winter-final-game1.Civ7Cfg` **twice** in Multiplayer -> Create Game -> Load Configuration before clicking Host Lobby (1st load switches map size; 2nd load locks exact 2-player slot count without extra AI)."
+          "step": "1v1 on Conts uses the non-resized Tiny (60x38, same landmass) map with both players spawned on the same landmass. Host it from `civ7-winter-final-game1-turn0.Civ7Save`: put it in `Saves/Multi/`, then Multiplayer -> Load Game. Don't host from the `.Civ7Cfg`: Civ VII would split players across Deep Ocean."
         },
         {"number": 2, "step": "Host (<@Ann>) hosts the Private Multiplayer lobby named \"Civ7 winter-final G1 [E60461]\" (Join Code: E60461)."},
         {
           "number": 3,
-          "step": "Verify Map: Conts (continents-voronoi.js) • Map Size: Tiny (Up to 4 Players) • Game Speed: Online • Age: Antiquity • Turn Timer: Dynamic (Competitive Standard)."
+          "step": "Verify Map: Conts (continents-voronoi.js) • Map Size: Tiny (Up to 4 Players) • Game Speed: Online • Age: Antiquity • Crises: no Antiquity plague • Turn Timer: Dynamic (Competitive Standard)."
         },
-        {"number": 4, "step": "Verify deterministic seeds in Advanced Setup -> Map Seed: 657557760 | Game Seed: 2109111386."},
-        {"number": 5, "step": "Antiquity Sea Check: Players split across 2 landmass groups separated by Deep Ocean (Conts)."},
         {
-          "number": 6,
+          "number": 4,
           "step": "Slot 1 (<@Ann>): Trung Trac + Heian (LEADER_TRUNG_TRAC / CIVILIZATION_HEIAN) • Mementos: All-T'oqapu Tunic / Altar Set • Steam: AnnTheGreat (76561190000000001)."
         },
-        {"number": 7, "step": "Slot 2 (<@Ben>): Friedrich, Oblique + Silla (LEADER_FRIEDRICH / CIVILIZATION_SILLA) • Mementos: All-T'oqapu Tunic / Altar Set."}
+        {"number": 5, "step": "Slot 2 (<@Ben>): Friedrich, Oblique + Silla (LEADER_FRIEDRICH / CIVILIZATION_SILLA) • Mementos: All-T'oqapu Tunic / Altar Set."},
+        {"number": 6, "step": "Antiquity Sea Check (custom map): Connected (all 2 players start on one landmass)."}
       ],
       "time_tested": true,
       "timer": "Dynamic (Competitive Standard)",
@@ -542,7 +537,7 @@ example("lobby-setup", [
       "game_number": 1,
       "game_seed": 2109111386,
       "how_to_load": "save",
-      "landmasses": 2,
+      "landmasses": 1,
       "lobby_name": "Civ7 winter-final G1 [E60461]",
       "map": "Conts",
       "map_name": "Two Rivers",
@@ -554,10 +549,10 @@ example("lobby-setup", [
       "note": "The map fits all players of the match.",
       "occasion": "custom_map",
       "ready": true,
-      "sea": "split",
+      "sea": "connected",
       "seed_tries": 0,
       "seeds_in_save": true,
-      "size": "Tiny (Up to 4 Players)",
+      "size": "Tiny (60x38, same landmass)",
       "size_tag": "MAPSIZE_TINY",
       "slots": [
         {
@@ -580,7 +575,7 @@ example("lobby-setup", [
             ]
           },
           "modern_count": 4,
-          "player": "Ann",
+          "player": "<@Ann>",
           "role": "Host (Team 1 — Coin Flip Winner)",
           "slot": 1,
           "slot_state": "partly",
@@ -606,7 +601,7 @@ example("lobby-setup", [
             ]
           },
           "modern_count": 4,
-          "player": "Ben",
+          "player": "<@Ben>",
           "role": "Team 2 • Player 2",
           "slot": 2,
           "slot_state": "drafted",
@@ -615,25 +610,24 @@ example("lobby-setup", [
       ],
       "speed": "Online",
       "speed_tag": "GAMESPEED_ONLINE",
-      "split": "1/1",
+      "split": "2",
       "state": "play",
       "steps": [
         {
           "number": 1,
-          "step": "Load `civ7-winter-final-game1.Civ7Cfg` **twice** in Multiplayer -> Create Game -> Load Configuration before clicking Host Lobby (1st load switches map size; 2nd load locks exact 2-player slot count without extra AI)."
+          "step": "1v1 on Conts uses the non-resized Tiny (60x38, same landmass) map with both players spawned on the same landmass. Host it from `civ7-winter-final-game1-turn0.Civ7Save`: put it in `Saves/Multi/`, then Multiplayer -> Load Game. Don't host from the `.Civ7Cfg`: Civ VII would split players across Deep Ocean."
         },
         {"number": 2, "step": "Host (<@Ann>) hosts the Private Multiplayer lobby named \"Civ7 winter-final G1 [E60461]\" (Join Code: E60461)."},
         {
           "number": 3,
-          "step": "Verify Map: Conts (continents-voronoi.js) • Map Size: Tiny (Up to 4 Players) • Game Speed: Online • Age: Antiquity • Turn Timer: Dynamic (Competitive Standard)."
+          "step": "Verify Map: Conts (continents-voronoi.js) • Map Size: Tiny (Up to 4 Players) • Game Speed: Online • Age: Antiquity • Crises: no Antiquity plague • Turn Timer: Dynamic (Competitive Standard)."
         },
-        {"number": 4, "step": "Verify deterministic seeds in Advanced Setup -> Map Seed: 657557760 | Game Seed: 2109111386."},
-        {"number": 5, "step": "Antiquity Sea Check: Players split across 2 landmass groups separated by Deep Ocean (Conts)."},
         {
-          "number": 6,
+          "number": 4,
           "step": "Slot 1 (<@Ann>): Trung Trac + Heian (LEADER_TRUNG_TRAC / CIVILIZATION_HEIAN) • Mementos: All-T'oqapu Tunic / Altar Set • Steam: AnnTheGreat (76561190000000001)."
         },
-        {"number": 7, "step": "Slot 2 (<@Ben>): Friedrich, Oblique + Silla (LEADER_FRIEDRICH / CIVILIZATION_SILLA) • Mementos: All-T'oqapu Tunic / Altar Set."}
+        {"number": 5, "step": "Slot 2 (<@Ben>): Friedrich, Oblique + Silla (LEADER_FRIEDRICH / CIVILIZATION_SILLA) • Mementos: All-T'oqapu Tunic / Altar Set."},
+        {"number": 6, "step": "Antiquity Sea Check (custom map): Connected (all 2 players start on one landmass)."}
       ],
       "time_tested": false,
       "timer": "Dynamic (Competitive Standard)",
@@ -788,7 +782,7 @@ example("lobby-setup", [
         {"number": 2, "step": "Host (<@Ann>) hosts the Private Multiplayer lobby named \"Civ7 FFA winter-ffa [DC1BD8]\" (Join Code: DC1BD8)."},
         {
           "number": 3,
-          "step": "Verify Map: Shattered Seas (shattered-seas-voronoi.js) • Map Size: Tiny (Up to 4 Players) • Game Speed: Online • Age: Antiquity • Turn Timer: Dynamic (Competitive Standard)."
+          "step": "Verify Map: Shattered Seas (shattered-seas-voronoi.js) • Map Size: Tiny (Up to 4 Players) • Game Speed: Online • Age: Antiquity • Crises: no Antiquity plague • Turn Timer: Dynamic (Competitive Standard)."
         },
         {"number": 4, "step": "Verify deterministic seeds in Advanced Setup -> Map Seed: 1227065809 | Game Seed: 1382964115."},
         {"number": 5, "step": "Antiquity Sea Check: Connected (0 Deep Ocean splits across 4 players)."},

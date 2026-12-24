@@ -7,6 +7,7 @@ shared({
     "verified": {"text": " ✓"},
     "ranked": {"text": "Ranked", "none": "Unranked"},
     "no_mementos": {"text": " • No Mementos"},
+    "crises": {"text": " • Crises: {crises}"},
     "sea": {
       "cases": {
         "unknown": "Unknown",

@@ -17,6 +17,7 @@ example("match-lobby", [
     ],
     "data": {
       "best_of": 3,
+      "crises": "",
       "draft": "per_player",
       "format": "Bo3 1v1",
       "host": "<@Ann>",
@@ -62,6 +63,7 @@ example("match-lobby", [
     ],
     "data": {
       "best_of": 1,
+      "crises": "",
       "draft": "per_player",
       "format": "6P FFA",
       "host": "<@Ann>",
@@ -134,6 +136,7 @@ example("match-lobby", [
     ],
     "data": {
       "best_of": 3,
+      "crises": "",
       "draft": "per_player",
       "format": "2v2 Bo3",
       "host": "<@Ann>",
@@ -190,6 +193,7 @@ example("match-lobby", [
     ],
     "data": {
       "best_of": 1,
+      "crises": "only invasion",
       "draft": "per_player",
       "format": "Bo1 1v1",
       "host": "<@Ann>",
@@ -218,6 +222,6 @@ example("match-lobby", [
         }
       ]
     },
-    "name": "Unranked, without mementos"
+    "name": "Unranked, without mementos, only one crisis"
   }
 ]);
