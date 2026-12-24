@@ -7,7 +7,7 @@
 **What has to be on it**
 
 - The map, as big as possible.
-- What can be painted: terrain, biomes, rivers and snow, features, resources, volcanoes, natural wonders, the start of each player.
+- What can be painted: terrain, biomes, rivers and snow, features, resources, volcanoes, natural wonders, discoveries (caves, ruins and camps, the small stars on the map), the start of each player.
 - Undo, redo, open, save.
 - Is the map fair? Numbers for each start, warnings, and whether it can be exported.
 - Settings of the lobby and the downloads.
