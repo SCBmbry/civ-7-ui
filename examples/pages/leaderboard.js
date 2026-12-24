@@ -1,6 +1,5 @@
 example("leaderboard", [
   {
-    "name": "A running season",
     "data": {
       "entries": [
         {
@@ -103,15 +102,16 @@ example("leaderboard", [
       "generated_at": "2026-01-01T12:00:00Z",
       "invite_url": "https://discord.com",
       "totals": {"bo3_matches": 41, "ffa_matches": 0, "players": 8, "save_uploads": 0}
-    }
+    },
+    "name": "A running season"
   },
   {
-    "name": "Nothing played yet",
     "data": {
       "entries": [],
       "generated_at": "2026-01-01T12:00:00Z",
       "invite_url": "https://discord.com",
       "totals": {"bo3_matches": 0, "ffa_matches": 0, "players": 0, "save_uploads": 0}
-    }
+    },
+    "name": "Nothing played yet"
   }
 ]);

@@ -1,6 +1,5 @@
 example("tier-list", [
   {
-    "name": "A running season",
     "data": {
       "analytics": {
         "antiquity_civs": [
@@ -1197,10 +1196,10 @@ example("tier-list", [
       },
       "generated_at": "2026-01-01T12:00:00Z",
       "invite_url": "https://discord.com"
-    }
+    },
+    "name": "A running season"
   },
   {
-    "name": "Nothing played yet",
     "data": {
       "analytics": {
         "antiquity_civs": null,
@@ -1215,6 +1214,7 @@ example("tier-list", [
       },
       "generated_at": "2026-01-01T12:00:00Z",
       "invite_url": "https://discord.com"
-    }
+    },
+    "name": "Nothing played yet"
   }
 ]);

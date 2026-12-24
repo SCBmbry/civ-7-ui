@@ -1,6 +1,5 @@
 example("overlay", [
   {
-    "name": "Choosing the map",
     "data": {
       "accent_color_hex": "#F1C40F",
       "best_of": 3,
@@ -16,10 +15,10 @@ example("overlay", [
       "teams": [{"name": "Team 1", "players": ["Finn"], "team_id": 0, "wins": 0}, {"name": "Team 2", "players": ["Eva"], "team_id": 1, "wins": 0}],
       "wins_a": 0,
       "wins_b": 0
-    }
+    },
+    "name": "Choosing the map"
   },
   {
-    "name": "One pick is in and still hidden",
     "data": {
       "accent_color_hex": "#F1C40F",
       "ban_leader_on_a": "Xerxes, the Achaemenid",
@@ -43,10 +42,10 @@ example("overlay", [
       ],
       "wins_a": 0,
       "wins_b": 0
-    }
+    },
+    "name": "One pick is in and still hidden"
   },
   {
-    "name": "First game",
     "data": {
       "accent_color_hex": "#F1C40F",
       "ban_leader_on_a": "Ashoka, World Conqueror",
@@ -90,10 +89,10 @@ example("overlay", [
       ],
       "wins_a": 0,
       "wins_b": 0
-    }
+    },
+    "name": "First game"
   },
   {
-    "name": "Third game, Modern Age",
     "data": {
       "accent_color_hex": "#F1C40F",
       "ban_leader_on_a": "Napoleon, Emperor",
@@ -141,10 +140,10 @@ example("overlay", [
       ],
       "wins_a": 1,
       "wins_b": 1
-    }
+    },
+    "name": "Third game, Modern Age"
   },
   {
-    "name": "Finished",
     "data": {
       "accent_color_hex": "#F1C40F",
       "ban_leader_on_a": "Pachacuti",
@@ -193,6 +192,7 @@ example("overlay", [
       "winner_id": "Cleo",
       "wins_a": 2,
       "wins_b": 1
-    }
+    },
+    "name": "Finished"
   }
 ]);

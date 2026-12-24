@@ -2,8 +2,8 @@ example("map-preview", [
   {
     "data": {
       "age": "Antiquity",
-      "balance": "Slight Edge",
-      "balance_gap": 28,
+      "balance": "Balanced",
+      "balance_gap": 21,
       "game_seed": 2109111386,
       "landmasses": 2,
       "map": "Conts",
@@ -20,8 +20,8 @@ example("map-preview", [
       "speed": "Online",
       "split": "1/1",
       "starts": [
-        {"picked": {"names": ["Trung Trac", "Heian"]}, "place": null, "player": "Ann", "score": 160, "slot": 1},
-        {"picked": {"names": ["Friedrich, Oblique", "Silla"]}, "place": null, "player": "Ben", "score": 132, "slot": 2}
+        {"picked": {"names": ["Trung Trac", "Heian"]}, "place": null, "player": "Ann", "score": 169, "slot": 1},
+        {"picked": {"names": ["Friedrich, Oblique", "Silla"]}, "place": null, "player": "Ben", "score": 148, "slot": 2}
       ]
     },
     "name": "The map of a match"
@@ -29,8 +29,8 @@ example("map-preview", [
   {
     "data": {
       "age": "Antiquity",
-      "balance": "Slight Edge",
-      "balance_gap": 28,
+      "balance": "Balanced",
+      "balance_gap": 21,
       "game_seed": 2109111386,
       "landmasses": 2,
       "map": "Conts",
@@ -47,8 +47,8 @@ example("map-preview", [
       "speed": "Online",
       "split": "1/1",
       "starts": [
-        {"picked": {"names": ["Trung Trac", "Heian"]}, "place": {"x": 14, "y": 17}, "player": "Ann", "score": 160, "slot": 1},
-        {"picked": {"names": ["Friedrich, Oblique", "Silla"]}, "place": {"x": 36, "y": 14}, "player": "Ben", "score": 132, "slot": 2}
+        {"picked": {"names": ["Trung Trac", "Heian"]}, "place": {"x": 14, "y": 17}, "player": "Ann", "score": 169, "slot": 1},
+        {"picked": {"names": ["Friedrich, Oblique", "Silla"]}, "place": {"x": 36, "y": 14}, "player": "Ben", "score": 148, "slot": 2}
       ]
     },
     "name": "The map of a save"
@@ -56,8 +56,8 @@ example("map-preview", [
   {
     "data": {
       "age": "Antiquity",
-      "balance": "Slight Edge",
-      "balance_gap": 28,
+      "balance": "Balanced",
+      "balance_gap": 21,
       "game_seed": 2109111386,
       "landmasses": 2,
       "map": "Conts",
@@ -74,8 +74,8 @@ example("map-preview", [
       "speed": "Online",
       "split": "1/1",
       "starts": [
-        {"picked": {"names": ["Trung Trac", "Heian"]}, "place": null, "player": "Ann", "score": 160, "slot": 1},
-        {"picked": {"names": ["Friedrich, Oblique", "Silla"]}, "place": null, "player": "Ben", "score": 132, "slot": 2}
+        {"picked": {"names": ["Trung Trac", "Heian"]}, "place": null, "player": "Ann", "score": 169, "slot": 1},
+        {"picked": {"names": ["Friedrich, Oblique", "Silla"]}, "place": null, "player": "Ben", "score": 148, "slot": 2}
       ]
     },
     "name": "The map of a save that only names the places"
@@ -83,8 +83,8 @@ example("map-preview", [
   {
     "data": {
       "age": "Antiquity",
-      "balance": "Slight Edge",
-      "balance_gap": 28,
+      "balance": "Balanced",
+      "balance_gap": 21,
       "game_seed": 2109111386,
       "landmasses": 2,
       "map": "Lakes",
@@ -101,8 +101,8 @@ example("map-preview", [
       "speed": "Online",
       "split": "1/1",
       "starts": [
-        {"picked": {"names": ["Trung Trac", "Heian"]}, "place": null, "player": "Ann", "score": 160, "slot": 1},
-        {"picked": {"names": ["Friedrich, Oblique", "Silla"]}, "place": null, "player": "Ben", "score": 132, "slot": 2}
+        {"picked": {"names": ["Trung Trac", "Heian"]}, "place": null, "player": "Ann", "score": 169, "slot": 1},
+        {"picked": {"names": ["Friedrich, Oblique", "Silla"]}, "place": null, "player": "Ben", "score": 148, "slot": 2}
       ]
     },
     "name": "Players on two landmasses"
