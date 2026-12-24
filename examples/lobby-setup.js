@@ -24,6 +24,7 @@ example("lobby-setup", [
       "occasion": "setup",
       "ready": false,
       "sea": "connected",
+      "sea_level": "",
       "seed_tries": 0,
       "seeds_in_save": true,
       "size": "Tiny (60x38, same landmass)",
@@ -120,6 +121,7 @@ example("lobby-setup", [
       "occasion": "setup",
       "ready": true,
       "sea": "connected",
+      "sea_level": "",
       "seed_tries": 0,
       "seeds_in_save": true,
       "size": "Tiny (60x38, same landmass)",
@@ -230,6 +232,7 @@ example("lobby-setup", [
       "occasion": "new_save",
       "ready": true,
       "sea": "connected",
+      "sea_level": "",
       "seed_tries": 0,
       "seeds_in_save": true,
       "size": "Tiny (60x38, same landmass)",
@@ -340,6 +343,7 @@ example("lobby-setup", [
       "occasion": "changed_save",
       "ready": true,
       "sea": "connected",
+      "sea_level": "",
       "seed_tries": 0,
       "seeds_in_save": true,
       "size": "Tiny (60x38, same landmass)",
@@ -450,6 +454,7 @@ example("lobby-setup", [
       "occasion": "setup",
       "ready": true,
       "sea": "even_split",
+      "sea_level": "",
       "seed_tries": 0,
       "seeds_in_save": true,
       "size": "Tiny (60x38, same landmass)",
@@ -550,6 +555,7 @@ example("lobby-setup", [
       "occasion": "custom_map",
       "ready": true,
       "sea": "connected",
+      "sea_level": "",
       "seed_tries": 0,
       "seeds_in_save": true,
       "size": "Tiny (60x38, same landmass)",
@@ -660,6 +666,7 @@ example("lobby-setup", [
       "occasion": "setup",
       "ready": true,
       "sea": "connected",
+      "sea_level": "",
       "seed_tries": 0,
       "seeds_in_save": false,
       "size": "Tiny (Up to 4 Players)",
@@ -810,16 +817,16 @@ example("lobby-setup", [
     "data": {
       "age": "Antiquity",
       "age_tag": "AGE_ANTIQUITY",
-      "code": "A09C57",
+      "code": "3B1FB6",
       "custom_map": false,
       "file": "civ7-seed-48213-ffa.Civ7Cfg",
       "game": "ffa",
-      "game_id": "91C75CB4-B6DF-BB6F-A09C-57FC90C10804",
+      "game_id": "2A82AC37-0C70-C02B-3B1F-B6653B72AE71",
       "game_number": 1,
       "game_seed": 7,
       "how_to_load": "config",
       "landmasses": 1,
-      "lobby_name": "Seed Preview [A09C57]",
+      "lobby_name": "Seed Preview [3B1FB6]",
       "map": "Pangea",
       "map_name": "",
       "map_script": "pangaea-voronoi.js",
@@ -831,6 +838,7 @@ example("lobby-setup", [
       "occasion": "setup",
       "ready": false,
       "sea": "connected",
+      "sea_level": "High",
       "seed_tries": 0,
       "seeds_in_save": false,
       "size": "Tiny (Up to 4 Players)",
@@ -926,7 +934,10 @@ example("lobby-setup", [
       "split": "4",
       "state": "draft",
       "steps": [
-        {"number": 1, "step": "Set Map: Pangea (pangaea-voronoi.js) • Map Size: Tiny (Up to 4 Players) • Game Speed: Online • Age: Antiquity."},
+        {
+          "number": 1,
+          "step": "Set Map: Pangea (pangaea-voronoi.js) • Map Size: Tiny (Up to 4 Players) • Sea Level: High • Game Speed: Online • Age: Antiquity."
+        },
         {"number": 2, "step": "Open Advanced Setup and enter deterministic seeds -> Map Seed: 48213 | Game Seed: 7."},
         {"number": 3, "step": "Antiquity Sea Check: Connected (0 Deep Ocean splits across 4 players)."}
       ],
@@ -934,6 +945,6 @@ example("lobby-setup", [
       "timer": "Dynamic (Competitive Standard)",
       "version": "civ7-lobby-setup/v1"
     },
-    "name": "Without a match"
+    "name": "Without a match, with more sea"
   }
 ]);

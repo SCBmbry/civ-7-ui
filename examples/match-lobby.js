@@ -26,6 +26,7 @@ example("match-lobby", [
       "no_mementos": false,
       "phase": "Open Lobby (1/2 players)",
       "ranked": true,
+      "sea_level": "",
       "team_count": 2,
       "teams": [
         {
@@ -72,6 +73,7 @@ example("match-lobby", [
       "no_mementos": false,
       "phase": "Open Lobby (4/6 players)",
       "ranked": true,
+      "sea_level": "",
       "team_count": 6,
       "teams": [
         {
@@ -145,6 +147,7 @@ example("match-lobby", [
       "no_mementos": false,
       "phase": "Open Lobby (4/4 players)",
       "ranked": true,
+      "sea_level": "",
       "team_count": 2,
       "teams": [
         {
@@ -202,6 +205,7 @@ example("match-lobby", [
       "no_mementos": true,
       "phase": "Open Lobby (2/2 players)",
       "ranked": false,
+      "sea_level": "High",
       "team_count": 2,
       "teams": [
         {
@@ -222,6 +226,6 @@ example("match-lobby", [
         }
       ]
     },
-    "name": "Unranked, without mementos, only one crisis"
+    "name": "Unranked, without mementos, only one crisis, more sea"
   }
 ]);

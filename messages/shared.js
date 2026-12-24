@@ -8,6 +8,7 @@ shared({
     "ranked": {"text": "Ranked", "none": "Unranked"},
     "no_mementos": {"text": " • No Mementos"},
     "crises": {"text": " • Crises: {crises}"},
+    "sea_level": {"text": " • Sea Level: {sea_level}"},
     "sea": {
       "cases": {
         "unknown": "Unknown",

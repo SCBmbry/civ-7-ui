@@ -8,7 +8,7 @@ message("map-preview", {
   "blocks": [
     {
       "title": "Map & Connectivity",
-      "text": "**Map:** {map} (`{map_script}`)\n**Size:** {size}\n**Age:** {age}\n**Speed:** {speed}\n**Antiquity Sea:** {sea}{settlements}{balance}"
+      "text": "**Map:** {map} (`{map_script}`)\n**Size:** {size}{sea_level}\n**Age:** {age}\n**Speed:** {speed}\n**Antiquity Sea:** {sea}{settlements}{balance}"
     },
     {"title": "Seeds", "text": "```text\nMap Random Seed : {map_seed}\nGame Random Seed: {game_seed}\n```"},
     {"title": "Player Spawns", "text": "{starts}{other_powers}"}
@@ -16,6 +16,7 @@ message("map-preview", {
   "footer": "{source}",
   "parts": {
     "origin": {"cases": {"seed": "Civ VII Seed Map Preview", "save": "Civ VII Save Map Preview"}},
+    "sea_level": {"text": "\n**Sea Level:** {sea_level}"},
     "settlements": {"text": "\n**Settlements:** {settlements}"},
     "balance": {"text": "\n**Start Balance:** {balance} (Δ {balance_gap})"},
     "starts": {"text": "**P{slot}** {player}{picked} — {place}{score}", "between": "\n"},

@@ -17,8 +17,8 @@ example("save-overview", [
       "game_seed": 7712,
       "last_turn": 112,
       "live_state": {
-        "balance": "Balanced",
-        "balance_gap": 0,
+        "balance": "Slight Edge",
+        "balance_gap": 50,
         "diplomacy": {"alliances": 1, "friendships": 1, "met": 14, "pacts": 1, "wars": 1},
         "effects": {"active": 602, "definitions": 5120, "instances": 733, "objects": 410, "requirement_sets": 96},
         "empires": {
@@ -32,22 +32,22 @@ example("save-overview", [
           "unit_count": 8
         },
         "grid": {
-          "coast": 590,
+          "coast": 729,
           "continents": 4,
-          "flat": 760,
+          "flat": 873,
           "height": 46,
-          "hills": 330,
-          "land": 1204,
-          "landmasses": 9,
-          "mountains": 114,
-          "ocean": 1610,
-          "river_tiles": 58,
-          "rivers": 17,
+          "hills": 194,
+          "land": 1255,
+          "landmasses": 29,
+          "mountains": 147,
+          "ocean": 1420,
+          "river_tiles": 41,
+          "rivers": 61,
           "width": 74,
           "wraps_x": true,
           "wraps_y": false
         },
-        "start_scores": [{"number": 1, "score": -300}, {"number": 2, "score": -300}, {"number": 3, "score": -300}, {"number": 4, "score": -300}]
+        "start_scores": [{"number": 1, "score": 299}, {"number": 2, "score": 312}, {"number": 3, "score": 277}, {"number": 4, "score": 262}]
       },
       "lobby": "Winter Cup, game 1",
       "map": "Continents Plus",
@@ -123,7 +123,7 @@ example("save-overview", [
             "wars_won": 0,
             "wonders": 3
           },
-          "place": {"color_1": "#C0392B", "color_2": "-", "x": 14, "y": 12},
+          "place": {"color_1": "#C0392B", "color_2": "-", "x": 18, "y": 5},
           "pool": null,
           "progress": {"civs": [{"civ": "Qing", "how": "2/3 Tea Improved"}], "count": 1, "more": 0},
           "slot": 0,
@@ -189,7 +189,7 @@ example("save-overview", [
             "wars_won": 0,
             "wonders": 2
           },
-          "place": {"color_1": "#2980B9", "color_2": "-", "x": 27, "y": 19},
+          "place": {"color_1": "#2980B9", "color_2": "-", "x": 11, "y": 22},
           "pool": {"civ_count": 3, "leader_count": 2},
           "progress": {"civs": [{"civ": "Qing", "how": "2/3 Tea Improved"}], "count": 1, "more": 0},
           "slot": 1,
@@ -268,7 +268,7 @@ example("save-overview", [
             "wars_won": 0,
             "wonders": 1
           },
-          "place": {"color_1": "#27AE60", "color_2": "-", "x": 40, "y": 12},
+          "place": {"color_1": "#27AE60", "color_2": "-", "x": 59, "y": 31},
           "pool": null,
           "progress": {"civs": [{"civ": "Qing", "how": "2/3 Tea Improved"}], "count": 1, "more": 0},
           "slot": 2,
@@ -328,7 +328,7 @@ example("save-overview", [
             "wars_won": 0,
             "wonders": 3
           },
-          "place": {"color_1": "#F39C12", "color_2": "-", "x": 53, "y": 19},
+          "place": {"color_1": "#F39C12", "color_2": "-", "x": 50, "y": 26},
           "pool": null,
           "progress": null,
           "slot": 3,
@@ -425,8 +425,8 @@ example("save-overview", [
       "game_seed": 7712,
       "last_turn": 112,
       "live_state": {
-        "balance": "Balanced",
-        "balance_gap": 0,
+        "balance": "Slight Edge",
+        "balance_gap": 50,
         "diplomacy": {"alliances": 1, "friendships": 1, "met": 14, "pacts": 1, "wars": 1},
         "effects": {"active": 602, "definitions": 5120, "instances": 733, "objects": 410, "requirement_sets": 96},
         "empires": {
@@ -440,22 +440,22 @@ example("save-overview", [
           "unit_count": 8
         },
         "grid": {
-          "coast": 590,
+          "coast": 729,
           "continents": 4,
-          "flat": 760,
+          "flat": 873,
           "height": 46,
-          "hills": 330,
-          "land": 1204,
-          "landmasses": 9,
-          "mountains": 114,
-          "ocean": 1610,
-          "river_tiles": 58,
-          "rivers": 17,
+          "hills": 194,
+          "land": 1255,
+          "landmasses": 29,
+          "mountains": 147,
+          "ocean": 1420,
+          "river_tiles": 41,
+          "rivers": 61,
           "width": 74,
           "wraps_x": true,
           "wraps_y": false
         },
-        "start_scores": [{"number": 1, "score": -300}, {"number": 2, "score": -300}, {"number": 3, "score": -300}, {"number": 4, "score": -300}]
+        "start_scores": [{"number": 1, "score": 299}, {"number": 2, "score": 312}, {"number": 3, "score": 277}, {"number": 4, "score": 262}]
       },
       "lobby": "Winter Cup, game 1",
       "map": "Continents Plus",
@@ -531,7 +531,7 @@ example("save-overview", [
             "wars_won": 0,
             "wonders": 3
           },
-          "place": {"color_1": "#C0392B", "color_2": "-", "x": 14, "y": 12},
+          "place": {"color_1": "#C0392B", "color_2": "-", "x": 18, "y": 5},
           "pool": null,
           "progress": {"civs": [{"civ": "Qing", "how": "2/3 Tea Improved"}], "count": 1, "more": 0},
           "slot": 0,
@@ -597,7 +597,7 @@ example("save-overview", [
             "wars_won": 0,
             "wonders": 2
           },
-          "place": {"color_1": "#2980B9", "color_2": "-", "x": 27, "y": 19},
+          "place": {"color_1": "#2980B9", "color_2": "-", "x": 11, "y": 22},
           "pool": {"civ_count": 3, "leader_count": 2},
           "progress": {"civs": [{"civ": "Qing", "how": "2/3 Tea Improved"}], "count": 1, "more": 0},
           "slot": 1,
@@ -676,7 +676,7 @@ example("save-overview", [
             "wars_won": 0,
             "wonders": 1
           },
-          "place": {"color_1": "#27AE60", "color_2": "-", "x": 40, "y": 12},
+          "place": {"color_1": "#27AE60", "color_2": "-", "x": 59, "y": 31},
           "pool": null,
           "progress": {"civs": [{"civ": "Qing", "how": "2/3 Tea Improved"}], "count": 1, "more": 0},
           "slot": 2,
@@ -736,7 +736,7 @@ example("save-overview", [
             "wars_won": 0,
             "wonders": 3
           },
-          "place": {"color_1": "#F39C12", "color_2": "-", "x": 53, "y": 19},
+          "place": {"color_1": "#F39C12", "color_2": "-", "x": 50, "y": 26},
           "pool": null,
           "progress": null,
           "slot": 3,
@@ -833,8 +833,8 @@ example("save-overview", [
       "game_seed": 7712,
       "last_turn": 112,
       "live_state": {
-        "balance": "Balanced",
-        "balance_gap": 0,
+        "balance": "Slight Edge",
+        "balance_gap": 50,
         "diplomacy": {"alliances": 1, "friendships": 1, "met": 14, "pacts": 1, "wars": 1},
         "effects": {"active": 602, "definitions": 5120, "instances": 733, "objects": 410, "requirement_sets": 96},
         "empires": {
@@ -848,22 +848,22 @@ example("save-overview", [
           "unit_count": 8
         },
         "grid": {
-          "coast": 590,
+          "coast": 729,
           "continents": 4,
-          "flat": 760,
+          "flat": 873,
           "height": 46,
-          "hills": 330,
-          "land": 1204,
-          "landmasses": 9,
-          "mountains": 114,
-          "ocean": 1610,
-          "river_tiles": 58,
-          "rivers": 17,
+          "hills": 194,
+          "land": 1255,
+          "landmasses": 29,
+          "mountains": 147,
+          "ocean": 1420,
+          "river_tiles": 41,
+          "rivers": 61,
           "width": 74,
           "wraps_x": true,
           "wraps_y": false
         },
-        "start_scores": [{"number": 1, "score": -300}, {"number": 2, "score": -300}, {"number": 3, "score": -300}, {"number": 4, "score": -300}]
+        "start_scores": [{"number": 1, "score": 299}, {"number": 2, "score": 312}, {"number": 3, "score": 277}, {"number": 4, "score": 262}]
       },
       "lobby": "Winter Cup, game 1",
       "map": "Continents Plus",
@@ -939,7 +939,7 @@ example("save-overview", [
             "wars_won": 0,
             "wonders": 3
           },
-          "place": {"color_1": "#C0392B", "color_2": "-", "x": 14, "y": 12},
+          "place": {"color_1": "#C0392B", "color_2": "-", "x": 18, "y": 5},
           "pool": null,
           "progress": {"civs": [{"civ": "Qing", "how": "2/3 Tea Improved"}], "count": 1, "more": 0},
           "slot": 0,
@@ -1005,7 +1005,7 @@ example("save-overview", [
             "wars_won": 0,
             "wonders": 2
           },
-          "place": {"color_1": "#2980B9", "color_2": "-", "x": 27, "y": 19},
+          "place": {"color_1": "#2980B9", "color_2": "-", "x": 11, "y": 22},
           "pool": {"civ_count": 3, "leader_count": 2},
           "progress": {"civs": [{"civ": "Qing", "how": "2/3 Tea Improved"}], "count": 1, "more": 0},
           "slot": 1,
@@ -1084,7 +1084,7 @@ example("save-overview", [
             "wars_won": 0,
             "wonders": 1
           },
-          "place": {"color_1": "#27AE60", "color_2": "-", "x": 40, "y": 12},
+          "place": {"color_1": "#27AE60", "color_2": "-", "x": 59, "y": 31},
           "pool": null,
           "progress": {"civs": [{"civ": "Qing", "how": "2/3 Tea Improved"}], "count": 1, "more": 0},
           "slot": 2,
@@ -1144,7 +1144,7 @@ example("save-overview", [
             "wars_won": 0,
             "wonders": 3
           },
-          "place": {"color_1": "#F39C12", "color_2": "-", "x": 53, "y": 19},
+          "place": {"color_1": "#F39C12", "color_2": "-", "x": 50, "y": 26},
           "pool": null,
           "progress": null,
           "slot": 3,
@@ -1296,8 +1296,8 @@ example("save-overview", [
       "game_seed": 7712,
       "last_turn": 112,
       "live_state": {
-        "balance": "Balanced",
-        "balance_gap": 0,
+        "balance": "Slight Edge",
+        "balance_gap": 50,
         "diplomacy": {"alliances": 1, "friendships": 1, "met": 14, "pacts": 1, "wars": 1},
         "effects": {"active": 602, "definitions": 5120, "instances": 733, "objects": 410, "requirement_sets": 96},
         "empires": {
@@ -1311,22 +1311,22 @@ example("save-overview", [
           "unit_count": 8
         },
         "grid": {
-          "coast": 590,
+          "coast": 729,
           "continents": 4,
-          "flat": 760,
+          "flat": 873,
           "height": 46,
-          "hills": 330,
-          "land": 1204,
-          "landmasses": 9,
-          "mountains": 114,
-          "ocean": 1610,
-          "river_tiles": 58,
-          "rivers": 17,
+          "hills": 194,
+          "land": 1255,
+          "landmasses": 29,
+          "mountains": 147,
+          "ocean": 1420,
+          "river_tiles": 41,
+          "rivers": 61,
           "width": 74,
           "wraps_x": true,
           "wraps_y": false
         },
-        "start_scores": [{"number": 1, "score": -300}, {"number": 2, "score": -300}, {"number": 3, "score": -300}, {"number": 4, "score": -300}]
+        "start_scores": [{"number": 1, "score": 299}, {"number": 2, "score": 312}, {"number": 3, "score": 277}, {"number": 4, "score": 262}]
       },
       "lobby": "Winter Cup, game 1",
       "map": "Continents Plus",
@@ -1402,7 +1402,7 @@ example("save-overview", [
             "wars_won": 0,
             "wonders": 3
           },
-          "place": {"color_1": "#C0392B", "color_2": "-", "x": 14, "y": 12},
+          "place": {"color_1": "#C0392B", "color_2": "-", "x": 18, "y": 5},
           "pool": null,
           "progress": {"civs": [{"civ": "Qing", "how": "2/3 Tea Improved"}], "count": 1, "more": 0},
           "slot": 0,
@@ -1468,7 +1468,7 @@ example("save-overview", [
             "wars_won": 0,
             "wonders": 2
           },
-          "place": {"color_1": "#2980B9", "color_2": "-", "x": 27, "y": 19},
+          "place": {"color_1": "#2980B9", "color_2": "-", "x": 11, "y": 22},
           "pool": {"civ_count": 3, "leader_count": 2},
           "progress": {"civs": [{"civ": "Qing", "how": "2/3 Tea Improved"}], "count": 1, "more": 0},
           "slot": 1,
@@ -1547,7 +1547,7 @@ example("save-overview", [
             "wars_won": 0,
             "wonders": 1
           },
-          "place": {"color_1": "#27AE60", "color_2": "-", "x": 40, "y": 12},
+          "place": {"color_1": "#27AE60", "color_2": "-", "x": 59, "y": 31},
           "pool": null,
           "progress": {"civs": [{"civ": "Qing", "how": "2/3 Tea Improved"}], "count": 1, "more": 0},
           "slot": 2,
@@ -1607,7 +1607,7 @@ example("save-overview", [
             "wars_won": 0,
             "wonders": 3
           },
-          "place": {"color_1": "#F39C12", "color_2": "-", "x": 53, "y": 19},
+          "place": {"color_1": "#F39C12", "color_2": "-", "x": 50, "y": 26},
           "pool": null,
           "progress": null,
           "slot": 3,

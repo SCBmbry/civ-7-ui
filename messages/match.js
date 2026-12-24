@@ -7,7 +7,7 @@ message("match", {
   "blocks": [
     {"title": "Teams & Scoreboard (Bo{best_of})", "text": "{teams}"},
     {"title": "Current Phase", "text": "{phase}", "side_by_side": true},
-    {"title": "Rules", "text": "Draft: `{draft}` • Map: `{map_mode}` • {ranked}{no_mementos}{crises}", "side_by_side": true},
+    {"title": "Rules", "text": "Draft: `{draft}` • Map: `{map_mode}` • {ranked}{no_mementos}{crises}{sea_level}", "side_by_side": true},
     {"title": "Active Game", "text": "Game {game} of {best_of} — **{map}**", "side_by_side": true, "if": "map"},
     {"title": "Map Selection", "text": "{map_choice}", "if": "map_choice"},
     {"title": "Game {game} — Rolled Pools", "text": "{player_pools}", "if": "player_pools"},

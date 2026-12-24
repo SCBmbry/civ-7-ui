@@ -9,7 +9,7 @@ message("lobby-setup", {
     {"title": "Lobby Summary", "text": "**Status:** {ready}\n**Lobby Name:** `{lobby_name}`\n**Join Code:** `{code}` • **Game GUID:** `{game_id}`"},
     {
       "title": "Game & Map Rules",
-      "text": "**Map:** {custom_map}\n**Size:** {size} (`{size_tag}`) • **Antiquity Sea:** {sea}\n**Speed:** {speed} (`{speed_tag}`) • **Active Age:** {age} (`{age_tag}`)\n**Turn Timer:** {timer} • **Mementos:** {mementos_allowed}\n**Time-Tested Mode:** {time_tested}"
+      "text": "**Map:** {custom_map}\n**Size:** {size} (`{size_tag}`){sea_level} • **Antiquity Sea:** {sea}\n**Speed:** {speed} (`{speed_tag}`) • **Active Age:** {age} (`{age_tag}`)\n**Turn Timer:** {timer} • **Mementos:** {mementos_allowed}\n**Time-Tested Mode:** {time_tested}"
     },
     {"title": "{seeds_in_save}", "text": "```text\nMap Random Seed : {map_seed}\nGame Random Seed: {game_seed}\n```"},
     {"title": "Player Slots", "text": "{slots}"},
@@ -29,6 +29,7 @@ message("lobby-setup", {
     "ready": {"text": "Ready to Host", "none": "Draft In Progress (Seeds & Pools Ready)"},
     "custom_map": {"text": "Custom map{map_name}, made from {map} (`{map_script}`)", "none": "{map} (`{map_tag}` / `{map_script}`)"},
     "map_name": {"text": " \"{map_name}\""},
+    "sea_level": {"text": " • **Sea Level:** {sea_level}"},
     "mementos_allowed": {"text": "Enabled", "none": "Disabled"},
     "time_tested": {"text": "Enabled (**Time-Tested Cross-Age Start**)", "none": "Standard Antiquity Start"},
     "seeds_in_save": {"text": "RNG Seeds (Already in the Save)", "none": "Deterministic RNG Seeds (Copy into Advanced Setup)"},

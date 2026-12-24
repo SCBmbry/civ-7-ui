@@ -65,7 +65,7 @@ example("save-players", [
             "wars_won": 0,
             "wonders": 3
           },
-          "place": {"color_1": "#C0392B", "color_2": "-", "x": 14, "y": 12},
+          "place": {"color_1": "#C0392B", "color_2": "-", "x": 18, "y": 5},
           "pool": null,
           "progress": {"civs": [{"civ": "Qing", "how": "2/3 Tea Improved"}], "count": 1, "more": 0},
           "slot": 0,
@@ -131,7 +131,7 @@ example("save-players", [
             "wars_won": 0,
             "wonders": 2
           },
-          "place": {"color_1": "#2980B9", "color_2": "-", "x": 27, "y": 19},
+          "place": {"color_1": "#2980B9", "color_2": "-", "x": 11, "y": 22},
           "pool": {"civ_count": 3, "leader_count": 2},
           "progress": {"civs": [{"civ": "Qing", "how": "2/3 Tea Improved"}], "count": 1, "more": 0},
           "slot": 1,
@@ -210,7 +210,7 @@ example("save-players", [
             "wars_won": 0,
             "wonders": 1
           },
-          "place": {"color_1": "#27AE60", "color_2": "-", "x": 40, "y": 12},
+          "place": {"color_1": "#27AE60", "color_2": "-", "x": 59, "y": 31},
           "pool": null,
           "progress": {"civs": [{"civ": "Qing", "how": "2/3 Tea Improved"}], "count": 1, "more": 0},
           "slot": 2,
@@ -270,7 +270,7 @@ example("save-players", [
             "wars_won": 0,
             "wonders": 3
           },
-          "place": {"color_1": "#F39C12", "color_2": "-", "x": 53, "y": 19},
+          "place": {"color_1": "#F39C12", "color_2": "-", "x": 50, "y": 26},
           "pool": null,
           "progress": null,
           "slot": 3,
@@ -338,7 +338,7 @@ example("save-players", [
             "wars_won": 0,
             "wonders": 3
           },
-          "place": {"color_1": "#C0392B", "color_2": "-", "x": 14, "y": 12},
+          "place": {"color_1": "#C0392B", "color_2": "-", "x": 18, "y": 5},
           "pool": null,
           "progress": {"civs": [{"civ": "Qing", "how": "2/3 Tea Improved"}], "count": 1, "more": 0},
           "slot": 0,
