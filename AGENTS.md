@@ -15,8 +15,8 @@ The bot itself is in `civ7-core`, save files, the map editor and the lobby card 
 2. Look at the page with its examples: `index.html#page/<name>/0`, or `pages/<name>.html?example=2` alone.
 3. Change `pages/<name>.html` and `pages/styles/<name>.css`. Colors and fonts that several pages share belong in `pages/styles/tokens.css`. How values get into a page is explained at the top of `pages/fill.js`.
 4. Look at every example at 1440, 768 and 390 wide, the empty one too. Nothing may be cut off or overlap.
-5. Take a new `today.png` (and `today-phone.png`), for example with
-   `msedge --headless=new --hide-scrollbars --window-size=1440,900 --screenshot=<file> "file:///<path>/pages/<name>.html?example=1"`
+   `node .claude/skills/run-civ7-ui/driver.js all <name>` takes the pictures and says which texts don't fit.
+5. Take a new `today.png` (and `today-phone.png`) with the same driver. [Its page](.claude/skills/run-civ7-ui/SKILL.md) shows how.
 6. `node studio/check.js`, commit, push. Tell the designer what differs from the drawing, and why.
 
 `map-editor` and `lobby-card` are built in `civ7-saves` (`mapeditor/assets/` and `save/imagegen.go`). Bring a new `today.png` here afterwards.
@@ -25,7 +25,7 @@ The bot itself is in `civ7-core`, save files, the map editor and the lobby card 
 
 - `node studio/check.js` checks all files the way the bot does, and more. It has to end with "are fine". Notes are only hints.
 - `node studio/check.js --fix` brings files into the tidy form that `index.html` writes, and adds new messages and pages to `studio/list.js`. That file keeps its order, because `index.html` shows everything in that order.
-- After a change to `studio/`, try it in a browser as a file (`file:///…/index.html`): click, type, undo, save.
+- After a change to `studio/`, play the tour through `index.html` (click, type, undo, drag, save): `node .claude/skills/run-civ7-ui/driver.js -q .claude/skills/run-civ7-ui/smoke.txt`. Try what it doesn't cover with [the driver](.claude/skills/run-civ7-ui/SKILL.md), too.
 
 ## Message files
 

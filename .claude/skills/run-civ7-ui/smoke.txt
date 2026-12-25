@@ -1,0 +1,90 @@
+# A tour through index.html and the pages. Run it before and after a change to studio/ or pages/.
+
+# Every message at once, and one with its examples.
+page
+expect Every message of the bot with made-up data
+click Queue panel #1
+expect Nobody is waiting
+choose Example = Four
+expect 2 of 2
+click Light
+click Phone
+picture queue-phone.png main
+click Dark
+click Computer
+
+# Click on a text in the message and change it. {names} come from the bot.
+click Use the buttons below #1
+fill Text below the title = Hello {nobody}
+expect The bot has nothing called {nobody} here
+fill Text below the title = Waiting: {wai
+expect waiting
+press Enter
+expect Waiting: 4
+press Ctrl+Z
+expect Everything is saved
+press Ctrl+Y
+expect Waiting: 4
+
+# Blocks: move, hide, delete, take back. Then the color, a button and an icon.
+drag Lobby Type > Queued Players
+expect Move down, off
+click Hide
+expect This block is hidden
+click Show again
+click Delete
+expect Block deleted
+click Undo
+expect Title = "Lobby Type"
+click Join Queue #1
+fill Icon = 🏛
+click green
+expect [green, on]
+click Queue panel #2
+click play
+
+# Save, in a folder that only exists here. Then somebody else changes the same file.
+click Save
+click Choose the folder
+expect + "color": "play",
+expect + {"title": "Lobby Type"
+expect "icon": "🏛"
+click Leave Queue #1
+fill Text = Go away
+js look.disk['queue.js'] = look.disk['queue.js'].replace('Join Queue', 'Come in'); 1
+click Save
+expect Changed somewhere else, too
+click Cancel
+click Save
+click Save anyway
+expect - [{"button": "join", "text": "Come in"
+expect Everything is saved
+
+# Texts and colors that several messages share.
+page shared
+choose Between two of them = Dot
+click {ranked}
+expect When there is nothing = "Unranked"
+page colors
+fill draft = #112233
+expect 2 files changed
+click Show it as it was
+click Save
+expect + "draft": "#112233"
+
+# The pages, in index.html and alone. They have to work on a phone, too.
+page page/tier-list/0
+click Phone
+expect Phone, on
+page pages/tier-list.html?example=1
+expect Ashoka
+fill Filter = agst
+text
+expect Augustus
+never Ashoka
+page pages/leaderboard.html?example=2 390x844
+picture leaderboard-empty.png page
+misfits
+expect everything fits
+page pages/overlay.html?example=3 800x400
+picture overlay.png
