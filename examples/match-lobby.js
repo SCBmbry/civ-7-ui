@@ -27,6 +27,7 @@ example("match-lobby", [
       "phase": "Open Lobby (1/2 players)",
       "ranked": true,
       "sea_level": "",
+      "settings": "",
       "team_count": 2,
       "teams": [
         {
@@ -74,6 +75,7 @@ example("match-lobby", [
       "phase": "Open Lobby (4/6 players)",
       "ranked": true,
       "sea_level": "",
+      "settings": "",
       "team_count": 6,
       "teams": [
         {
@@ -148,6 +150,7 @@ example("match-lobby", [
       "phase": "Open Lobby (4/4 players)",
       "ranked": true,
       "sea_level": "",
+      "settings": "",
       "team_count": 2,
       "teams": [
         {
@@ -206,6 +209,7 @@ example("match-lobby", [
       "phase": "Open Lobby (2/2 players)",
       "ranked": false,
       "sea_level": "High",
+      "settings": "",
       "team_count": 2,
       "teams": [
         {
@@ -227,5 +231,48 @@ example("match-lobby", [
       ]
     },
     "name": "Unranked, without mementos, only one crisis, more sea"
+  },
+  {
+    "buttons": [
+      {
+        "disabled": true,
+        "name": "join",
+        "values": {"filled": 1, "size": 1, "team": "Team 1", "team_players": [{"captain": false, "player": "<@Ann>", "steam": null}]}
+      },
+      {"name": "join", "values": {"filled": 0, "size": 1, "team": "Team 2", "team_players": null}},
+      {"name": "leave"},
+      {"disabled": true, "name": "balance"},
+      {"disabled": true, "name": "shuffle"},
+      {"disabled": true, "name": "start"},
+      {"name": "cancel"},
+      {"name": "link_steam"},
+      {"name": "refresh_steam"}
+    ],
+    "data": {
+      "best_of": 3,
+      "crises": "",
+      "draft": "per_player",
+      "format": "Bo3 1v1",
+      "host": "<@Ann>",
+      "map_mode": "veto",
+      "match_id": "autumn-long",
+      "no_mementos": false,
+      "phase": "Open Lobby (1/2 players)",
+      "ranked": true,
+      "sea_level": "",
+      "settings": "Game Speed: Standard • Age Length: Long • Disaster Frequency: Light",
+      "team_count": 2,
+      "teams": [
+        {
+          "filled": 1,
+          "series": {"wins": 0},
+          "size": 1,
+          "team": "Team 1",
+          "team_players": [{"captain": false, "player": "<@Ann>", "steam": {"steam_id": "76561190000000001", "steam_name": "AnnTheGreat", "verified": true}}]
+        },
+        {"filled": 0, "series": {"wins": 0}, "size": 1, "team": "Team 2", "team_players": null}
+      ]
+    },
+    "name": "Other settings"
   }
 ]);

@@ -6,7 +6,7 @@ message("match-lobby", {
   "title": "Civ VII {format} — Open Lobby `{match_id}`",
   "blocks": [
     {"title": "Status", "text": "{phase}", "side_by_side": true},
-    {"title": "Settings", "text": "Draft: `{draft}` • Map: `{map_mode}` • {ranked}{no_mementos}{crises}{sea_level}", "side_by_side": true},
+    {"title": "Settings", "text": "Draft: `{draft}` • Map: `{map_mode}` • {ranked}{no_mementos}{crises}{sea_level}{settings}", "side_by_side": true},
     {"title": "Teams & Open Seats", "text": "{teams}"},
     {"title": "Host", "text": "{host}", "side_by_side": true, "if": "host"}
   ],

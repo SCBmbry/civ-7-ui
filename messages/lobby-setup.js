@@ -9,7 +9,7 @@ message("lobby-setup", {
     {"title": "Lobby Summary", "text": "**Status:** {ready}\n**Lobby Name:** `{lobby_name}`\n**Join Code:** `{code}` • **Game GUID:** `{game_id}`"},
     {
       "title": "Game & Map Rules",
-      "text": "**Map:** {custom_map}\n**Size:** {size} (`{size_tag}`){sea_level} • **Antiquity Sea:** {sea}{balance}\n**Speed:** {speed} (`{speed_tag}`) • **Active Age:** {age} (`{age_tag}`)\n**Turn Timer:** {timer} • **Mementos:** {mementos_allowed}\n**Time-Tested Mode:** {time_tested}"
+      "text": "**Map:** {custom_map}\n**Size:** {size} (`{size_tag}`){sea_level} • **Antiquity Sea:** {sea}{balance}\n**Speed:** {speed} (`{speed_tag}`) • **Active Age:** {age} (`{age_tag}`)\n**Turn Timer:** {timer} • **Mementos:** {mementos_allowed}{settings}\n**Time-Tested Mode:** {time_tested}"
     },
     {"title": "{seeds_in_save}", "text": "```text\nMap Random Seed : {map_seed}\nGame Random Seed: {game_seed}\n```", "if": "map_seed"},
     {"title": "Player Slots", "text": "{slots}"},
@@ -30,6 +30,7 @@ message("lobby-setup", {
     "custom_map": {"text": "Custom map{map_name}, made from {map} (`{map_script}`)", "none": "{map} (`{map_tag}` / `{map_script}`)"},
     "map_name": {"text": " \"{map_name}\""},
     "sea_level": {"text": " • **Sea Level:** {sea_level}"},
+    "settings": {"text": "\n**Other Settings:** {settings}"},
     "balance": {"text": "\n**Starts:** {balance} ({balance_gap}% apart{maps_compared})"},
     "maps_compared": {"text": ", the most equal of {maps_compared} maps"},
     "mementos_allowed": {"text": "Enabled", "none": "Disabled"},

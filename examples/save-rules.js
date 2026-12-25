@@ -2,7 +2,7 @@ example("save-rules", [
   {
     "data": {
       "age_length": "Standard",
-      "countdown": "Short",
+      "countdown": "10 Turns",
       "created": "2026-05-06 18:02 UTC",
       "difficulty": "Sovereign",
       "file": "AutoSave_0112.Civ7Save",
@@ -17,6 +17,7 @@ example("save-rules", [
       "save_name": "AutoSave_0112",
       "saved": "2026-05-06 21:14 UTC",
       "sea_level": "Standard",
+      "settings": "",
       "size": "Small",
       "speed": "Online",
       "timer_base": 60,
@@ -44,6 +45,7 @@ example("save-rules", [
       "save_name": "Turn 1",
       "saved": "",
       "sea_level": "-",
+      "settings": "",
       "size": "-",
       "speed": "-",
       "timer_base": 0,
@@ -52,5 +54,33 @@ example("save-rules", [
       "version": "-"
     },
     "name": "Little is known"
+  },
+  {
+    "data": {
+      "age_length": "Long",
+      "countdown": "10 Turns",
+      "created": "2026-05-06 18:02 UTC",
+      "difficulty": "Sovereign",
+      "file": "AutoSave_0112.Civ7Save",
+      "game_id": "0E8A41C2-EXAMPLE",
+      "game_seed": 7712,
+      "lobby": "Winter Cup, game 1",
+      "map": "Continents Plus",
+      "map_script": "{base-standard}maps/continents-plus.js",
+      "map_seed": 48213,
+      "platform": "PC",
+      "rules": "Standard",
+      "save_name": "AutoSave_0112",
+      "saved": "2026-05-06 21:14 UTC",
+      "sea_level": "Standard",
+      "settings": "Disaster Frequency: Light",
+      "size": "Small",
+      "speed": "Online",
+      "timer_base": 60,
+      "timer_turn": 1,
+      "transition": "Regroup",
+      "version": "1.5.1"
+    },
+    "name": "Other settings"
   }
 ]);

@@ -30,6 +30,7 @@ example("lobby-setup", [
       "sea_level": "",
       "seed_tries": 0,
       "seeds_in_save": true,
+      "settings": "",
       "size": "Tiny (Up to 4 Players)",
       "size_tag": "MAPSIZE_TINY",
       "slots": [
@@ -100,7 +101,7 @@ example("lobby-setup", [
       "age": "Antiquity",
       "age_tag": "AGE_ANTIQUITY",
       "balance": "Balanced",
-      "balance_gap": 4,
+      "balance_gap": 3,
       "code": "E60461",
       "custom_map": true,
       "file": "civ7-winter-final-game1-turn0.Civ7Save",
@@ -114,7 +115,7 @@ example("lobby-setup", [
       "map": "Conts",
       "map_name": "",
       "map_script": "continents-voronoi.js",
-      "map_seed": 119775456,
+      "map_seed": 220017389,
       "map_tag": "MAP_CONTINENTS",
       "maps_compared": 48,
       "match_id": "winter-final",
@@ -126,6 +127,7 @@ example("lobby-setup", [
       "sea_level": "",
       "seed_tries": 0,
       "seeds_in_save": true,
+      "settings": "",
       "size": "Tiny (60x38, same landmass)",
       "size_tag": "MAPSIZE_TINY",
       "slots": [
@@ -204,7 +206,7 @@ example("lobby-setup", [
         {"number": 6, "step": "Antiquity Sea Check (custom map): Connected (all 2 players start on one landmass)."},
         {
           "number": 7,
-          "step": "Fair Starts: Balanced, 4% between the best and the worst. Of 48 maps, this one is the most equal for these leaders and civilizations, with the land for the next settlements included."
+          "step": "Fair Starts: Balanced, 3% between the best and the worst. Of 48 maps, this one is the most equal for these leaders and civilizations, with the land for the next settlements included."
         }
       ],
       "time_tested": false,
@@ -218,7 +220,7 @@ example("lobby-setup", [
       "age": "Antiquity",
       "age_tag": "AGE_ANTIQUITY",
       "balance": "Balanced",
-      "balance_gap": 4,
+      "balance_gap": 3,
       "code": "E60461",
       "custom_map": true,
       "file": "civ7-winter-final-game1-turn0.Civ7Save",
@@ -232,7 +234,7 @@ example("lobby-setup", [
       "map": "Conts",
       "map_name": "",
       "map_script": "continents-voronoi.js",
-      "map_seed": 119775456,
+      "map_seed": 220017389,
       "map_tag": "MAP_CONTINENTS",
       "maps_compared": 48,
       "match_id": "winter-final",
@@ -244,6 +246,7 @@ example("lobby-setup", [
       "sea_level": "",
       "seed_tries": 0,
       "seeds_in_save": true,
+      "settings": "",
       "size": "Tiny (60x38, same landmass)",
       "size_tag": "MAPSIZE_TINY",
       "slots": [
@@ -322,7 +325,7 @@ example("lobby-setup", [
         {"number": 6, "step": "Antiquity Sea Check (custom map): Connected (all 2 players start on one landmass)."},
         {
           "number": 7,
-          "step": "Fair Starts: Balanced, 4% between the best and the worst. Of 48 maps, this one is the most equal for these leaders and civilizations, with the land for the next settlements included."
+          "step": "Fair Starts: Balanced, 3% between the best and the worst. Of 48 maps, this one is the most equal for these leaders and civilizations, with the land for the next settlements included."
         }
       ],
       "time_tested": false,
@@ -336,7 +339,7 @@ example("lobby-setup", [
       "age": "Antiquity",
       "age_tag": "AGE_ANTIQUITY",
       "balance": "Balanced",
-      "balance_gap": 4,
+      "balance_gap": 3,
       "code": "E60461",
       "custom_map": true,
       "file": "civ7-winter-final-game1-turn0.Civ7Save",
@@ -350,7 +353,7 @@ example("lobby-setup", [
       "map": "Conts",
       "map_name": "",
       "map_script": "continents-voronoi.js",
-      "map_seed": 119775456,
+      "map_seed": 220017389,
       "map_tag": "MAP_CONTINENTS",
       "maps_compared": 48,
       "match_id": "winter-final",
@@ -362,6 +365,7 @@ example("lobby-setup", [
       "sea_level": "",
       "seed_tries": 0,
       "seeds_in_save": true,
+      "settings": "",
       "size": "Tiny (60x38, same landmass)",
       "size_tag": "MAPSIZE_TINY",
       "slots": [
@@ -440,7 +444,7 @@ example("lobby-setup", [
         {"number": 6, "step": "Antiquity Sea Check (custom map): Connected (all 2 players start on one landmass)."},
         {
           "number": 7,
-          "step": "Fair Starts: Balanced, 4% between the best and the worst. Of 48 maps, this one is the most equal for these leaders and civilizations, with the land for the next settlements included."
+          "step": "Fair Starts: Balanced, 3% between the best and the worst. Of 48 maps, this one is the most equal for these leaders and civilizations, with the land for the next settlements included."
         }
       ],
       "time_tested": false,
@@ -454,7 +458,7 @@ example("lobby-setup", [
       "age": "Antiquity",
       "age_tag": "AGE_ANTIQUITY",
       "balance": "Balanced",
-      "balance_gap": 4,
+      "balance_gap": 3,
       "code": "E60461",
       "custom_map": true,
       "file": "civ7-winter-final-turn0.Civ7Save",
@@ -468,7 +472,7 @@ example("lobby-setup", [
       "map": "Lakes",
       "map_name": "",
       "map_script": "continents-voronoi.js",
-      "map_seed": 119775456,
+      "map_seed": 220017389,
       "map_tag": "MAP_CONTINENTS",
       "maps_compared": 48,
       "match_id": "winter-final",
@@ -480,6 +484,7 @@ example("lobby-setup", [
       "sea_level": "",
       "seed_tries": 0,
       "seeds_in_save": true,
+      "settings": "",
       "size": "Tiny (60x38, same landmass)",
       "size_tag": "MAPSIZE_TINY",
       "slots": [
@@ -548,7 +553,7 @@ example("lobby-setup", [
         {"number": 6, "step": "Antiquity Sea Check (custom map): Connected (all 2 players start on one landmass)."},
         {
           "number": 7,
-          "step": "Fair Starts: Balanced, 4% between the best and the worst. Of 48 maps, this one is the most equal for these leaders and civilizations, with the land for the next settlements included."
+          "step": "Fair Starts: Balanced, 3% between the best and the worst. Of 48 maps, this one is the most equal for these leaders and civilizations, with the land for the next settlements included."
         }
       ],
       "time_tested": true,
@@ -562,7 +567,7 @@ example("lobby-setup", [
       "age": "Antiquity",
       "age_tag": "AGE_ANTIQUITY",
       "balance": "Balanced",
-      "balance_gap": 4,
+      "balance_gap": 3,
       "code": "E60461",
       "custom_map": true,
       "file": "civ7-winter-final-turn0.Civ7Save",
@@ -576,7 +581,7 @@ example("lobby-setup", [
       "map": "Conts",
       "map_name": "Two Rivers",
       "map_script": "continents-voronoi.js",
-      "map_seed": 119775456,
+      "map_seed": 220017389,
       "map_tag": "MAP_CONTINENTS",
       "maps_compared": 48,
       "match_id": "winter-final",
@@ -588,6 +593,7 @@ example("lobby-setup", [
       "sea_level": "",
       "seed_tries": 0,
       "seeds_in_save": true,
+      "settings": "",
       "size": "Tiny (60x38, same landmass)",
       "size_tag": "MAPSIZE_TINY",
       "slots": [
@@ -666,7 +672,7 @@ example("lobby-setup", [
         {"number": 6, "step": "Antiquity Sea Check (custom map): Connected (all 2 players start on one landmass)."},
         {
           "number": 7,
-          "step": "Fair Starts: Balanced, 4% between the best and the worst. Of 48 maps, this one is the most equal for these leaders and civilizations, with the land for the next settlements included."
+          "step": "Fair Starts: Balanced, 3% between the best and the worst. Of 48 maps, this one is the most equal for these leaders and civilizations, with the land for the next settlements included."
         }
       ],
       "time_tested": false,
@@ -706,6 +712,7 @@ example("lobby-setup", [
       "sea_level": "",
       "seed_tries": 0,
       "seeds_in_save": false,
+      "settings": "",
       "size": "Tiny (Up to 4 Players)",
       "size_tag": "MAPSIZE_TINY",
       "slots": [
@@ -858,8 +865,127 @@ example("lobby-setup", [
     "data": {
       "age": "Antiquity",
       "age_tag": "AGE_ANTIQUITY",
+      "balance": "Balanced",
+      "balance_gap": 2,
+      "code": "E6E767",
+      "custom_map": true,
+      "file": "civ7-winter-long-game1-turn0.Civ7Save",
+      "game": "series",
+      "game_id": "8C258421-93A5-9A47-E6E7-676B62FCCF34",
+      "game_number": 1,
+      "game_seed": 329620039,
+      "how_to_load": "save",
+      "landmasses": 1,
+      "lobby_name": "Civ7 winter-long G1 [E6E767]",
+      "map": "Conts",
+      "map_name": "",
+      "map_script": "continents-voronoi.js",
+      "map_seed": 1025770034,
+      "map_tag": "MAP_CONTINENTS",
+      "maps_compared": 48,
+      "match_id": "winter-long",
+      "mementos_allowed": true,
+      "note": "",
+      "occasion": "setup",
+      "ready": true,
+      "sea": "connected",
+      "sea_level": "",
+      "seed_tries": 0,
+      "seeds_in_save": true,
+      "settings": "Age Length: Long • Disaster Frequency: Light",
+      "size": "Tiny (60x38, same landmass)",
+      "size_tag": "MAPSIZE_TINY",
+      "slots": [
+        {
+          "account": "AnnTheGreat",
+          "account_id": "76561190000000001",
+          "antiquity_count": 5,
+          "civ": "Heian",
+          "civ_age": "Antiquity",
+          "civ_or_random": true,
+          "civ_tag": "CIVILIZATION_HEIAN",
+          "early_start": false,
+          "exploration_count": 4,
+          "leader": "Trung Trac",
+          "leader_count": 4,
+          "leader_tag": "LEADER_TRUNG_TRAC",
+          "mementos": {
+            "carried": [
+              {"memento": "All-T'oqapu Tunic", "memento_tag": "MEMENTO_PACHACUTI_ALL_TOQAPU_TUNIC"},
+              {"memento": "Altar Set", "memento_tag": "MEMENTO_CONFUCIUS_ALTAR_SET"}
+            ]
+          },
+          "modern_count": 4,
+          "player": "<@Ann>",
+          "role": "Host (Team 1 — Coin Flip Winner)",
+          "slot": 1,
+          "slot_state": "drafted",
+          "steam_account": "both"
+        },
+        {
+          "account": "",
+          "account_id": "",
+          "antiquity_count": 5,
+          "civ": "Silla",
+          "civ_age": "Antiquity",
+          "civ_or_random": true,
+          "civ_tag": "CIVILIZATION_SILLA",
+          "early_start": false,
+          "exploration_count": 4,
+          "leader": "Friedrich, Oblique",
+          "leader_count": 4,
+          "leader_tag": "LEADER_FRIEDRICH",
+          "mementos": {
+            "carried": [
+              {"memento": "All-T'oqapu Tunic", "memento_tag": "MEMENTO_PACHACUTI_ALL_TOQAPU_TUNIC"},
+              {"memento": "Altar Set", "memento_tag": "MEMENTO_CONFUCIUS_ALTAR_SET"}
+            ]
+          },
+          "modern_count": 4,
+          "player": "<@Ben>",
+          "role": "Team 2 • Player 2",
+          "slot": 2,
+          "slot_state": "drafted",
+          "steam_account": ""
+        }
+      ],
+      "speed": "Standard",
+      "speed_tag": "GAMESPEED_STANDARD",
+      "split": "2",
+      "state": "play",
+      "steps": [
+        {
+          "number": 1,
+          "step": "1v1 on Conts uses the non-resized Tiny (60x38, same landmass) map with both players spawned on the same landmass. Host it from `civ7-winter-long-game1-turn0.Civ7Save`: put it in `Saves/Multi/`, then Multiplayer -> Load Game. Don't host from the `.Civ7Cfg`: Civ VII would split players across Deep Ocean."
+        },
+        {"number": 2, "step": "Host (<@Ann>) hosts the Private Multiplayer lobby named \"Civ7 winter-long G1 [E6E767]\" (Join Code: E6E767)."},
+        {
+          "number": 3,
+          "step": "Verify Map: Conts (continents-voronoi.js) • Map Size: Tiny (Up to 4 Players) • Game Speed: Standard • Age: Antiquity • Crises: no Antiquity plague • Turn Timer: Dynamic (Competitive Standard) • Age Length: Long • Disaster Frequency: Light."
+        },
+        {
+          "number": 4,
+          "step": "Slot 1 (<@Ann>): Trung Trac + Heian (LEADER_TRUNG_TRAC / CIVILIZATION_HEIAN) • Mementos: All-T'oqapu Tunic / Altar Set • Steam: AnnTheGreat (76561190000000001)."
+        },
+        {"number": 5, "step": "Slot 2 (<@Ben>): Friedrich, Oblique + Silla (LEADER_FRIEDRICH / CIVILIZATION_SILLA) • Mementos: All-T'oqapu Tunic / Altar Set."},
+        {"number": 6, "step": "Antiquity Sea Check (custom map): Connected (all 2 players start on one landmass)."},
+        {
+          "number": 7,
+          "step": "Fair Starts: Balanced, 2% between the best and the worst. Of 48 maps, this one is the most equal for these leaders and civilizations, with the land for the next settlements included."
+        }
+      ],
+      "time_tested": false,
+      "timer": "Dynamic (Competitive Standard)",
+      "version": "civ7-lobby-setup/v1"
+    },
+    "name": "Other settings"
+  },
+  {
+    "data": {
+      "age": "Antiquity",
+      "age_tag": "AGE_ANTIQUITY",
       "balance": "Uneven",
-      "balance_gap": 28,
+      "balance_gap": 37,
       "code": "3B1FB6",
       "custom_map": false,
       "file": "civ7-seed-48213-ffa.Civ7Cfg",
@@ -885,6 +1011,7 @@ example("lobby-setup", [
       "sea_level": "High",
       "seed_tries": 0,
       "seeds_in_save": false,
+      "settings": "",
       "size": "Tiny (Up to 4 Players)",
       "size_tag": "MAPSIZE_TINY",
       "slots": [

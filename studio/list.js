@@ -4,6 +4,7 @@ list({
     "match-lobby",
     "match",
     "match-notes",
+    "match-settings",
     "match-cancelled",
     "match-missing",
     "free-plan-line",

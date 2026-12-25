@@ -9,6 +9,11 @@ message("save-notes", {
       "if": "not_used"
     },
     {"title": "📤 {next_age} draft updated", "text": "{next_age} pools rebuilt from in-game unlocks.{bans_open}\n{unlocks}", "if": "draft_updated"},
+    {
+      "title": "📤 {next_age} draft",
+      "text": "Every civilization is unlocked in this game, so the {next_age} pools stay as they are.{bans_open}",
+      "if": "every_civ"
+    },
     {"title": "Steam Accounts Linked from Save", "text": "{accounts}", "if": "accounts"},
     {"title": "Suggested Standings (1-Click Confirm)", "text": "{standings}", "if": "standings"}
   ],

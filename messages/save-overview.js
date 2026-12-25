@@ -29,7 +29,10 @@ message("save-overview", {
     "map_known": {"text": "Map: **{map}{map_script}**\n"},
     "map_script": {"text": " (`{map_script}`)"},
     "seeds_known": {"text": "\nSea: `{sea_level}` | MapSeed: `{map_seed}` | GameSeed: `{game_seed}`"},
-    "options_known": {"text": "\nMementos: `{mementos_allowed}` | AgeLen: `{age_length}` | Transition: `{transition}` | Timer: `{timer_base}s+{timer_turn}s`"},
+    "options_known": {
+      "text": "\nMementos: `{mementos_allowed}` | AgeLen: `{age_length}` | Transition: `{transition}` | Timer: `{timer_base}s+{timer_turn}s`{settings}"
+    },
+    "settings": {"text": "\nSettings: {settings}"},
     "mementos_allowed": {"cases": {"yes": "On", "no": "Off", "unknown": "?"}},
     "turn_player": {"cases": {"known": "**{turn_leader}** ({turn_civ}, Slot {turn_slot})", "unknown": "Slot {turn_slot}"}},
     "players": {

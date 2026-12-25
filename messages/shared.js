@@ -9,6 +9,7 @@ shared({
     "no_mementos": {"text": " • No Mementos"},
     "crises": {"text": " • Crises: {crises}"},
     "sea_level": {"text": " • Sea Level: {sea_level}"},
+    "settings": {"text": " • {settings}"},
     "sea": {
       "cases": {
         "unknown": "Unknown",

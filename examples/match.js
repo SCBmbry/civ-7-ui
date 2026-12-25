@@ -44,6 +44,7 @@ example("match", [
       "save_skipped": null,
       "save_used": null,
       "sea_level": "",
+      "settings": "",
       "standings_report": null,
       "state": "draft",
       "team_count": 2,
@@ -118,6 +119,7 @@ example("match", [
       "save_skipped": null,
       "save_used": null,
       "sea_level": "",
+      "settings": "",
       "standings_report": null,
       "state": "draft",
       "team_count": 2,
@@ -283,6 +285,7 @@ example("match", [
       "save_skipped": null,
       "save_used": null,
       "sea_level": "",
+      "settings": "",
       "standings_report": null,
       "state": "draft",
       "team_count": 2,
@@ -449,6 +452,7 @@ example("match", [
       "save_skipped": null,
       "save_used": null,
       "sea_level": "",
+      "settings": "",
       "standings_report": null,
       "state": "draft",
       "team_count": 2,
@@ -614,6 +618,7 @@ example("match", [
       "save_skipped": null,
       "save_used": null,
       "sea_level": "",
+      "settings": "",
       "standings_report": null,
       "state": "draft",
       "team_count": 2,
@@ -778,6 +783,7 @@ example("match", [
       "save_skipped": null,
       "save_used": null,
       "sea_level": "",
+      "settings": "",
       "standings_report": null,
       "state": "draft",
       "team_count": 2,
@@ -941,6 +947,7 @@ example("match", [
       "save_skipped": null,
       "save_used": null,
       "sea_level": "",
+      "settings": "",
       "standings_report": null,
       "state": "draft",
       "team_count": 2,
@@ -1003,7 +1010,7 @@ example("match", [
         "lobby_map": "Conts",
         "lobby_size": "Tiny (60x38, same landmass)",
         "lobby_speed": "Online",
-        "map_seed": 1063554012,
+        "map_seed": 220017389,
         "slots": [
           {
             "civ": "Heian",
@@ -1145,6 +1152,7 @@ example("match", [
       "save_skipped": null,
       "save_used": null,
       "sea_level": "",
+      "settings": "",
       "standings_report": null,
       "state": "play",
       "team_count": 2,
@@ -1208,7 +1216,7 @@ example("match", [
         "lobby_map": "Conts",
         "lobby_size": "Tiny (60x38, same landmass)",
         "lobby_speed": "Online",
-        "map_seed": 1063554012,
+        "map_seed": 220017389,
         "slots": [
           {
             "civ": "Heian",
@@ -1350,6 +1358,7 @@ example("match", [
       "save_skipped": null,
       "save_used": null,
       "sea_level": "",
+      "settings": "",
       "standings_report": null,
       "state": "play",
       "team_count": 2,
@@ -1400,7 +1409,7 @@ example("match", [
         "lobby_map": "Conts",
         "lobby_size": "Tiny (60x38, same landmass)",
         "lobby_speed": "Online",
-        "map_seed": 1063554012,
+        "map_seed": 220017389,
         "slots": [
           {
             "civ": "Heian",
@@ -1542,6 +1551,7 @@ example("match", [
       "save_skipped": null,
       "save_used": null,
       "sea_level": "",
+      "settings": "",
       "standings_report": null,
       "state": "play",
       "team_count": 2,
@@ -1601,7 +1611,7 @@ example("match", [
         "lobby_map": "Conts",
         "lobby_size": "Tiny (60x38, same landmass)",
         "lobby_speed": "Online",
-        "map_seed": 1063554012,
+        "map_seed": 220017389,
         "slots": [
           {
             "civ": "Heian",
@@ -1743,6 +1753,7 @@ example("match", [
       "save_skipped": null,
       "save_used": null,
       "sea_level": "",
+      "settings": "",
       "standings_report": null,
       "state": "draft",
       "team_count": 2,
@@ -1804,7 +1815,7 @@ example("match", [
         "lobby_map": "Conts",
         "lobby_size": "Tiny (60x38, same landmass)",
         "lobby_speed": "Online",
-        "map_seed": 1063554012,
+        "map_seed": 220017389,
         "slots": [
           {
             "civ": "Heian",
@@ -1946,6 +1957,7 @@ example("match", [
       "save_skipped": {"next_age": "Exploration", "skipped_by": "<@Ben>"},
       "save_used": null,
       "sea_level": "",
+      "settings": "",
       "standings_report": null,
       "state": "draft",
       "team_count": 2,
@@ -2005,7 +2017,7 @@ example("match", [
         "lobby_map": "Conts",
         "lobby_size": "Tiny (60x38, same landmass)",
         "lobby_speed": "Online",
-        "map_seed": 1063554012,
+        "map_seed": 220017389,
         "slots": [
           {
             "civ": "Heian",
@@ -2147,6 +2159,7 @@ example("match", [
       "save_skipped": {"next_age": "Exploration", "skipped_by": "<@Ben>"},
       "save_used": null,
       "sea_level": "",
+      "settings": "",
       "standings_report": null,
       "state": "draft",
       "team_count": 2,
@@ -2217,7 +2230,7 @@ example("match", [
         "lobby_map": "Conts",
         "lobby_size": "Tiny (60x38, same landmass)",
         "lobby_speed": "Online",
-        "map_seed": 1063554012,
+        "map_seed": 220017389,
         "slots": [
           {
             "civ": "Sengoku",
@@ -2359,6 +2372,7 @@ example("match", [
       "save_skipped": null,
       "save_used": null,
       "sea_level": "",
+      "settings": "",
       "standings_report": null,
       "state": "play",
       "team_count": 2,
@@ -2428,7 +2442,7 @@ example("match", [
         "lobby_map": "Conts",
         "lobby_size": "Tiny (60x38, same landmass)",
         "lobby_speed": "Online",
-        "map_seed": 1063554012,
+        "map_seed": 220017389,
         "slots": [
           {
             "civ": "Sengoku",
@@ -2573,6 +2587,7 @@ example("match", [
       "save_skipped": null,
       "save_used": {"file": "End of Exploration.Civ7Save", "next_age": "Modern", "turn": 118},
       "sea_level": "",
+      "settings": "",
       "standings_report": null,
       "state": "draft",
       "team_count": 2,
@@ -2640,7 +2655,7 @@ example("match", [
         "lobby_map": "Conts",
         "lobby_size": "Tiny (60x38, same landmass)",
         "lobby_speed": "Online",
-        "map_seed": 1063554012,
+        "map_seed": 220017389,
         "slots": [
           {
             "civ": "Sengoku",
@@ -2785,6 +2800,7 @@ example("match", [
       "save_skipped": null,
       "save_used": {"file": "End of Exploration.Civ7Save", "next_age": "Modern", "turn": 118},
       "sea_level": "",
+      "settings": "",
       "standings_report": null,
       "state": "draft",
       "team_count": 2,
@@ -2856,7 +2872,7 @@ example("match", [
         "lobby_map": "Conts",
         "lobby_size": "Tiny (60x38, same landmass)",
         "lobby_speed": "Online",
-        "map_seed": 1063554012,
+        "map_seed": 220017389,
         "slots": [
           {
             "civ": "Meiji Japanese",
@@ -3014,6 +3030,7 @@ example("match", [
       "save_skipped": null,
       "save_used": null,
       "sea_level": "",
+      "settings": "",
       "standings_report": null,
       "state": "play",
       "team_count": 2,
@@ -3085,7 +3102,7 @@ example("match", [
         "lobby_map": "Conts",
         "lobby_size": "Tiny (60x38, same landmass)",
         "lobby_speed": "Online",
-        "map_seed": 1063554012,
+        "map_seed": 220017389,
         "slots": [
           {
             "civ": "Meiji Japanese",
@@ -3243,6 +3260,7 @@ example("match", [
       "save_skipped": null,
       "save_used": null,
       "sea_level": "",
+      "settings": "",
       "standings_report": null,
       "state": "play",
       "team_count": 2,
@@ -3298,14 +3316,14 @@ example("match", [
       "game": 2,
       "latest_save": null,
       "lobby": {
-        "fair_starts": {"balance": "Balanced", "balance_gap": 1, "maps_compared": 48},
+        "fair_starts": {"balance": "Balanced", "balance_gap": 0, "maps_compared": 48},
         "game_seed": 1071674878,
         "lobby_age": "Antiquity",
         "lobby_code": "76C561",
         "lobby_map": "Donut",
         "lobby_size": "Tiny (Up to 4 Players)",
         "lobby_speed": "Online",
-        "map_seed": 1637111290,
+        "map_seed": 1476182652,
         "slots": [
           {
             "civ": "Egyptian",
@@ -3462,6 +3480,7 @@ example("match", [
       "save_skipped": null,
       "save_used": null,
       "sea_level": "",
+      "settings": "",
       "standings_report": null,
       "state": "play",
       "team_count": 2,
@@ -3509,14 +3528,14 @@ example("match", [
       "game": 3,
       "latest_save": null,
       "lobby": {
-        "fair_starts": {"balance": "Balanced", "balance_gap": 1, "maps_compared": 48},
+        "fair_starts": {"balance": "Balanced", "balance_gap": 4, "maps_compared": 48},
         "game_seed": 81915358,
         "lobby_age": "Modern",
         "lobby_code": "D54C31",
         "lobby_map": "Terra",
         "lobby_size": "Tiny (60x38, same landmass)",
         "lobby_speed": "Online",
-        "map_seed": 465701610,
+        "map_seed": 723501501,
         "slots": [
           {
             "civ": "Bugandan",
@@ -3686,6 +3705,7 @@ example("match", [
       "save_skipped": null,
       "save_used": null,
       "sea_level": "",
+      "settings": "",
       "standings_report": null,
       "state": "completed",
       "team_count": 2,
@@ -3740,7 +3760,7 @@ example("match", [
         "lobby_map": "Conts",
         "lobby_size": "Tiny (60x38, same landmass)",
         "lobby_speed": "Online",
-        "map_seed": 1063554012,
+        "map_seed": 220017389,
         "slots": [
           {
             "civ": "Heian",
@@ -3882,6 +3902,7 @@ example("match", [
       "save_skipped": null,
       "save_used": null,
       "sea_level": "",
+      "settings": "",
       "standings_report": null,
       "state": "cancelled",
       "team_count": 2,
@@ -3936,7 +3957,7 @@ example("match", [
         "lobby_map": "Conts",
         "lobby_size": "Tiny (60x38, same landmass)",
         "lobby_speed": "Online",
-        "map_seed": 1063554012,
+        "map_seed": 220017389,
         "slots": [
           {
             "civ": "Heian",
@@ -4078,6 +4099,7 @@ example("match", [
       "save_skipped": null,
       "save_used": null,
       "sea_level": "",
+      "settings": "",
       "standings_report": null,
       "state": "completed",
       "team_count": 2,
@@ -4160,6 +4182,7 @@ example("match", [
       "save_skipped": null,
       "save_used": null,
       "sea_level": "",
+      "settings": "",
       "standings_report": null,
       "state": "draft",
       "team_count": 4,
@@ -4422,6 +4445,7 @@ example("match", [
       "save_skipped": null,
       "save_used": null,
       "sea_level": "",
+      "settings": "",
       "standings_report": null,
       "state": "draft",
       "team_count": 4,
@@ -4756,6 +4780,7 @@ example("match", [
       "save_skipped": null,
       "save_used": null,
       "sea_level": "",
+      "settings": "",
       "standings_report": null,
       "state": "play",
       "team_count": 4,
@@ -5103,6 +5128,7 @@ example("match", [
       "save_skipped": null,
       "save_used": null,
       "sea_level": "",
+      "settings": "",
       "standings_report": {
         "places": [
           {"place": 1, "team": "Seat 3", "team_players": [{"captain": false, "player": "<@Cleo>", "steam": null}]},
@@ -5450,6 +5476,7 @@ example("match", [
       "save_skipped": null,
       "save_used": null,
       "sea_level": "",
+      "settings": "",
       "standings_report": null,
       "state": "completed",
       "team_count": 4,
@@ -5538,6 +5565,7 @@ example("match", [
       "save_skipped": null,
       "save_used": null,
       "sea_level": "",
+      "settings": "",
       "standings_report": null,
       "state": "draft",
       "team_count": 2,
@@ -5716,6 +5744,7 @@ example("match", [
       "save_skipped": null,
       "save_used": null,
       "sea_level": "",
+      "settings": "",
       "standings_report": null,
       "state": "draft",
       "team_count": 2,
@@ -5846,7 +5875,7 @@ example("match", [
         "lobby_map": "Conts",
         "lobby_size": "Tiny (Up to 4 Players)",
         "lobby_speed": "Online",
-        "map_seed": 1744948393,
+        "map_seed": 214981417,
         "slots": [
           {
             "civ": "Han",
@@ -5922,6 +5951,7 @@ example("match", [
       "save_skipped": null,
       "save_used": null,
       "sea_level": "",
+      "settings": "",
       "standings_report": null,
       "state": "play",
       "team_count": 2,

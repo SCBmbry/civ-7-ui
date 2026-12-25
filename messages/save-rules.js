@@ -11,13 +11,14 @@ message("save-rules", {
     },
     {
       "title": "Map, Seeds & Mechanics",
-      "text": "Map: **{map}** (`{map_script}`)\nSize: `{size}` • Sea Level: `{sea_level}`\nSpeed: `{speed}` • Diff: `{difficulty}` • Rules: `{rules}`\nMap Seed: `{map_seed}` • Game Seed: `{game_seed}`\nAge Length: `{age_length}` • Transition: `{transition}` • Countdown: `{countdown}`\nTurn Timer: Base `{timer_base}s` + Per Turn `{timer_turn}s`"
+      "text": "Map: **{map}** (`{map_script}`)\nSize: `{size}` • Sea Level: `{sea_level}`\nSpeed: `{speed}` • Diff: `{difficulty}` • Rules: `{rules}`\nMap Seed: `{map_seed}` • Game Seed: `{game_seed}`\nAge Length: `{age_length}` • Transition: `{transition}` • Countdown: `{countdown}`\nTurn Timer: Base `{timer_base}s` + Per Turn `{timer_turn}s`{settings}"
     }
   ],
   "parts": {
     "lobby": {"text": "{lobby}", "none": "-"},
     "created": {"text": "{created}", "none": "-"},
     "saved": {"text": "{saved}", "none": "-"},
-    "map_script": {"text": "{map_script}", "none": "-"}
+    "map_script": {"text": "{map_script}", "none": "-"},
+    "settings": {"text": "\nOther Settings: {settings}"}
   }
 });
