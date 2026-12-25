@@ -30,7 +30,7 @@ node .claude/skills/run-civ7-ui/driver.js all overlay queue
 ```
 
 This takes a page or a message with each of its examples: pages at 1440, 768 and 390 wide, the overlay (it is for
-OBS) at 1920 and 800, messages as on a computer and on a phone. `all` without a name takes the four pages, in 8 s.
+OBS) at 1920 and 800, messages as on a computer and on a phone. `all` without a name takes the four pages, in 6 s.
 Below a picture stands what people can't read there: text that is cut off, outside of the window, only there after
 scrolling sideways, or on top of other text.
 
