@@ -18,12 +18,14 @@ message("map-preview", {
     "origin": {"cases": {"seed": "Civ VII Seed Map Preview", "save": "Civ VII Save Map Preview"}},
     "sea_level": {"text": "\n**Sea Level:** {sea_level}"},
     "settlements": {"text": "\n**Settlements:** {settlements}"},
-    "balance": {"text": "\n**Start Balance:** {balance} (Δ {balance_gap})"},
+    "balance": {"text": "\n**Start Balance:** {balance} ({balance_gap}% apart{maps_compared})"},
+    "maps_compared": {"text": ", the most equal of {maps_compared} maps"},
     "starts": {"text": "**P{slot}** {player}{picked} — {place}{score}", "between": "\n"},
     "picked": {"text": " ({names})"},
     "names": {"text": "{item}", "between": " / "},
     "place": {"text": "`({x}, {y})`", "none": "Seed-estimated region"},
-    "score": {"text": " • Start Score: `{score}`"},
+    "score": {"text": " • Start: `{score}`{land}"},
+    "land": {"text": " • Land: `{land}`"},
     "other_powers": {"text": "\nMinor Civs / Independents plotted: **{other_powers}**"},
     "source": {
       "cases": {

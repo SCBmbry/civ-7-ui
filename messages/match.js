@@ -15,7 +15,7 @@ message("match", {
     {"title": "Game {game} — Draft Status", "text": "{draft_step}{next_ages}", "if": "draft_step"},
     {
       "title": "Game {game} — Multiplayer Lobby Setup",
-      "text": "Code: `{lobby_code}` • Map: **{lobby_map}** (`{lobby_size}`, `{lobby_speed}`) • Age: **{lobby_age}**{time_tested}\nSeeds: Map `{map_seed}` | Game `{game_seed}`\n{slots}",
+      "text": "Code: `{lobby_code}` • Map: **{lobby_map}** (`{lobby_size}`, `{lobby_speed}`) • Age: **{lobby_age}**{time_tested}\nSeeds: Map `{map_seed}` | Game `{game_seed}`{fair_starts}\n{slots}",
       "if": "lobby"
     },
     {
@@ -143,6 +143,7 @@ message("match", {
     "age_revealed": {"text": "**{age} Picks (Revealed):** {age_picks}", "none": "**{age} Transition:** In progress"},
     "age_picks": {"text": "{player}: `{civ}`", "between": " | "},
     "time_tested": {"text": " • **Time-Tested Start**"},
+    "fair_starts": {"text": "\nStarts: **{balance}** — best and worst {balance_gap}% apart, the most equal of {maps_compared} maps"},
     "slots": {"text": "• Slot {slot} ({player}): **{leader}** (`{leader_tag}`) + **{civ}** (`{civ_tag}`){slot_mementos}", "between": "\n"},
     "slot_mementos": {"text": " • Mementos: {mementos_used}"},
     "mementos_used": {"text": "`{item}`", "between": " / "},

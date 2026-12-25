@@ -3,31 +3,34 @@ example("lobby-setup", [
     "data": {
       "age": "Antiquity",
       "age_tag": "AGE_ANTIQUITY",
+      "balance": "",
+      "balance_gap": 0,
       "code": "E60461",
-      "custom_map": true,
-      "file": "civ7-winter-final-game1-turn0.Civ7Save",
+      "custom_map": false,
+      "file": "",
       "game": "series",
       "game_id": "27318900-FDB6-7C5A-E604-610E299716F8",
       "game_number": 1,
-      "game_seed": 2109111386,
-      "how_to_load": "save",
-      "landmasses": 1,
+      "game_seed": 0,
+      "how_to_load": "no_map",
+      "landmasses": 0,
       "lobby_name": "Civ7 winter-final G1 [E60461]",
       "map": "Conts",
       "map_name": "",
       "map_script": "continents-voronoi.js",
-      "map_seed": 657557760,
+      "map_seed": 0,
       "map_tag": "MAP_CONTINENTS",
+      "maps_compared": 0,
       "match_id": "winter-final",
       "mementos_allowed": true,
       "note": "",
       "occasion": "setup",
       "ready": false,
-      "sea": "connected",
+      "sea": "unknown",
       "sea_level": "",
       "seed_tries": 0,
       "seeds_in_save": true,
-      "size": "Tiny (60x38, same landmass)",
+      "size": "Tiny (Up to 4 Players)",
       "size_tag": "MAPSIZE_TINY",
       "slots": [
         {
@@ -75,20 +78,16 @@ example("lobby-setup", [
       ],
       "speed": "Online",
       "speed_tag": "GAMESPEED_ONLINE",
-      "split": "2",
+      "split": "",
       "state": "draft",
       "steps": [
+        {"number": 1, "step": "Host (<@Ann>) hosts the Private Multiplayer lobby named \"Civ7 winter-final G1 [E60461]\" (Join Code: E60461)."},
         {
-          "number": 1,
-          "step": "1v1 on Conts uses the non-resized Tiny (60x38, same landmass) map with both players spawned on the same landmass. Host it from `civ7-winter-final-game1-turn0.Civ7Save`: put it in `Saves/Multi/`, then Multiplayer -> Load Game. Don't host from the `.Civ7Cfg`: Civ VII would split players across Deep Ocean."
-        },
-        {"number": 2, "step": "Host (<@Ann>) hosts the Private Multiplayer lobby named \"Civ7 winter-final G1 [E60461]\" (Join Code: E60461)."},
-        {
-          "number": 3,
+          "number": 2,
           "step": "Verify Map: Conts (continents-voronoi.js) • Map Size: Tiny (Up to 4 Players) • Game Speed: Online • Age: Antiquity • Crises: no Antiquity plague • Turn Timer: Dynamic (Competitive Standard)."
         },
-        {"number": 4, "step": "Finish Pregame Bans to populate every player's locked Leader and Game-Start Civilization."},
-        {"number": 5, "step": "Antiquity Sea Check (custom map): Connected (all 2 players start on one landmass)."}
+        {"number": 3, "step": "There is no map yet: it is chosen when every leader and civilization is known, so that all starts are equally good."},
+        {"number": 4, "step": "Finish Pregame Bans to populate every player's locked Leader and Game-Start Civilization."}
       ],
       "time_tested": false,
       "timer": "Dynamic (Competitive Standard)",
@@ -100,6 +99,8 @@ example("lobby-setup", [
     "data": {
       "age": "Antiquity",
       "age_tag": "AGE_ANTIQUITY",
+      "balance": "Balanced",
+      "balance_gap": 4,
       "code": "E60461",
       "custom_map": true,
       "file": "civ7-winter-final-game1-turn0.Civ7Save",
@@ -113,8 +114,9 @@ example("lobby-setup", [
       "map": "Conts",
       "map_name": "",
       "map_script": "continents-voronoi.js",
-      "map_seed": 657557760,
+      "map_seed": 119775456,
       "map_tag": "MAP_CONTINENTS",
+      "maps_compared": 48,
       "match_id": "winter-final",
       "mementos_allowed": true,
       "note": "",
@@ -199,7 +201,11 @@ example("lobby-setup", [
           "step": "Slot 1 (<@Ann>): Trung Trac + Heian (LEADER_TRUNG_TRAC / CIVILIZATION_HEIAN) • Mementos: All-T'oqapu Tunic / Altar Set • Steam: AnnTheGreat (76561190000000001)."
         },
         {"number": 5, "step": "Slot 2 (<@Ben>): Friedrich, Oblique + Silla (LEADER_FRIEDRICH / CIVILIZATION_SILLA) • Mementos: All-T'oqapu Tunic / Altar Set."},
-        {"number": 6, "step": "Antiquity Sea Check (custom map): Connected (all 2 players start on one landmass)."}
+        {"number": 6, "step": "Antiquity Sea Check (custom map): Connected (all 2 players start on one landmass)."},
+        {
+          "number": 7,
+          "step": "Fair Starts: Balanced, 4% between the best and the worst. Of 48 maps, this one is the most equal for these leaders and civilizations, with the land for the next settlements included."
+        }
       ],
       "time_tested": false,
       "timer": "Dynamic (Competitive Standard)",
@@ -211,6 +217,8 @@ example("lobby-setup", [
     "data": {
       "age": "Antiquity",
       "age_tag": "AGE_ANTIQUITY",
+      "balance": "Balanced",
+      "balance_gap": 4,
       "code": "E60461",
       "custom_map": true,
       "file": "civ7-winter-final-game1-turn0.Civ7Save",
@@ -224,8 +232,9 @@ example("lobby-setup", [
       "map": "Conts",
       "map_name": "",
       "map_script": "continents-voronoi.js",
-      "map_seed": 657557760,
+      "map_seed": 119775456,
       "map_tag": "MAP_CONTINENTS",
+      "maps_compared": 48,
       "match_id": "winter-final",
       "mementos_allowed": true,
       "note": "",
@@ -310,7 +319,11 @@ example("lobby-setup", [
           "step": "Slot 1 (<@Ann>): Trung Trac + Heian (LEADER_TRUNG_TRAC / CIVILIZATION_HEIAN) • Mementos: All-T'oqapu Tunic / Altar Set • Steam: AnnTheGreat (76561190000000001)."
         },
         {"number": 5, "step": "Slot 2 (<@Ben>): Friedrich, Oblique + Silla (LEADER_FRIEDRICH / CIVILIZATION_SILLA) • Mementos: All-T'oqapu Tunic / Altar Set."},
-        {"number": 6, "step": "Antiquity Sea Check (custom map): Connected (all 2 players start on one landmass)."}
+        {"number": 6, "step": "Antiquity Sea Check (custom map): Connected (all 2 players start on one landmass)."},
+        {
+          "number": 7,
+          "step": "Fair Starts: Balanced, 4% between the best and the worst. Of 48 maps, this one is the most equal for these leaders and civilizations, with the land for the next settlements included."
+        }
       ],
       "time_tested": false,
       "timer": "Dynamic (Competitive Standard)",
@@ -322,6 +335,8 @@ example("lobby-setup", [
     "data": {
       "age": "Antiquity",
       "age_tag": "AGE_ANTIQUITY",
+      "balance": "Balanced",
+      "balance_gap": 4,
       "code": "E60461",
       "custom_map": true,
       "file": "civ7-winter-final-game1-turn0.Civ7Save",
@@ -335,8 +350,9 @@ example("lobby-setup", [
       "map": "Conts",
       "map_name": "",
       "map_script": "continents-voronoi.js",
-      "map_seed": 657557760,
+      "map_seed": 119775456,
       "map_tag": "MAP_CONTINENTS",
+      "maps_compared": 48,
       "match_id": "winter-final",
       "mementos_allowed": true,
       "note": "",
@@ -421,7 +437,11 @@ example("lobby-setup", [
           "step": "Slot 1 (<@Ann>): Trung Trac + Heian (LEADER_TRUNG_TRAC / CIVILIZATION_HEIAN) • Mementos: All-T'oqapu Tunic / Altar Set • Steam: AnnTheGreat (76561190000000001)."
         },
         {"number": 5, "step": "Slot 2 (<@Ben>): Friedrich, Oblique + Silla (LEADER_FRIEDRICH / CIVILIZATION_SILLA) • Mementos: All-T'oqapu Tunic / Altar Set."},
-        {"number": 6, "step": "Antiquity Sea Check (custom map): Connected (all 2 players start on one landmass)."}
+        {"number": 6, "step": "Antiquity Sea Check (custom map): Connected (all 2 players start on one landmass)."},
+        {
+          "number": 7,
+          "step": "Fair Starts: Balanced, 4% between the best and the worst. Of 48 maps, this one is the most equal for these leaders and civilizations, with the land for the next settlements included."
+        }
       ],
       "time_tested": false,
       "timer": "Dynamic (Competitive Standard)",
@@ -433,6 +453,8 @@ example("lobby-setup", [
     "data": {
       "age": "Antiquity",
       "age_tag": "AGE_ANTIQUITY",
+      "balance": "Balanced",
+      "balance_gap": 4,
       "code": "E60461",
       "custom_map": true,
       "file": "civ7-winter-final-turn0.Civ7Save",
@@ -446,8 +468,9 @@ example("lobby-setup", [
       "map": "Lakes",
       "map_name": "",
       "map_script": "continents-voronoi.js",
-      "map_seed": 657557760,
+      "map_seed": 119775456,
       "map_tag": "MAP_CONTINENTS",
+      "maps_compared": 48,
       "match_id": "winter-final",
       "mementos_allowed": false,
       "note": "",
@@ -522,7 +545,11 @@ example("lobby-setup", [
           "step": "Slot 1 (<@Ann>): Trung Trac + Heian (LEADER_TRUNG_TRAC / CIVILIZATION_HEIAN) • Mementos: All-T'oqapu Tunic / Altar Set • Steam: AnnTheGreat (76561190000000001)."
         },
         {"number": 5, "step": "Slot 2 (<@Ben>): Friedrich, Oblique + Silla (LEADER_FRIEDRICH / CIVILIZATION_SILLA) • Mementos: All-T'oqapu Tunic / Altar Set."},
-        {"number": 6, "step": "Antiquity Sea Check (custom map): Connected (all 2 players start on one landmass)."}
+        {"number": 6, "step": "Antiquity Sea Check (custom map): Connected (all 2 players start on one landmass)."},
+        {
+          "number": 7,
+          "step": "Fair Starts: Balanced, 4% between the best and the worst. Of 48 maps, this one is the most equal for these leaders and civilizations, with the land for the next settlements included."
+        }
       ],
       "time_tested": true,
       "timer": "Dynamic (Competitive Standard)",
@@ -534,6 +561,8 @@ example("lobby-setup", [
     "data": {
       "age": "Antiquity",
       "age_tag": "AGE_ANTIQUITY",
+      "balance": "Balanced",
+      "balance_gap": 4,
       "code": "E60461",
       "custom_map": true,
       "file": "civ7-winter-final-turn0.Civ7Save",
@@ -547,8 +576,9 @@ example("lobby-setup", [
       "map": "Conts",
       "map_name": "Two Rivers",
       "map_script": "continents-voronoi.js",
-      "map_seed": 657557760,
+      "map_seed": 119775456,
       "map_tag": "MAP_CONTINENTS",
+      "maps_compared": 48,
       "match_id": "winter-final",
       "mementos_allowed": true,
       "note": "The map fits all players of the match.",
@@ -633,7 +663,11 @@ example("lobby-setup", [
           "step": "Slot 1 (<@Ann>): Trung Trac + Heian (LEADER_TRUNG_TRAC / CIVILIZATION_HEIAN) • Mementos: All-T'oqapu Tunic / Altar Set • Steam: AnnTheGreat (76561190000000001)."
         },
         {"number": 5, "step": "Slot 2 (<@Ben>): Friedrich, Oblique + Silla (LEADER_FRIEDRICH / CIVILIZATION_SILLA) • Mementos: All-T'oqapu Tunic / Altar Set."},
-        {"number": 6, "step": "Antiquity Sea Check (custom map): Connected (all 2 players start on one landmass)."}
+        {"number": 6, "step": "Antiquity Sea Check (custom map): Connected (all 2 players start on one landmass)."},
+        {
+          "number": 7,
+          "step": "Fair Starts: Balanced, 4% between the best and the worst. Of 48 maps, this one is the most equal for these leaders and civilizations, with the land for the next settlements included."
+        }
       ],
       "time_tested": false,
       "timer": "Dynamic (Competitive Standard)",
@@ -645,6 +679,8 @@ example("lobby-setup", [
     "data": {
       "age": "Antiquity",
       "age_tag": "AGE_ANTIQUITY",
+      "balance": "Slight Edge",
+      "balance_gap": 9,
       "code": "DC1BD8",
       "custom_map": false,
       "file": "civ7-winter-ffa-ffa.Civ7Cfg",
@@ -658,8 +694,9 @@ example("lobby-setup", [
       "map": "Shattered Seas",
       "map_name": "",
       "map_script": "shattered-seas-voronoi.js",
-      "map_seed": 1227065809,
+      "map_seed": 1917482735,
       "map_tag": "MAP_SHATTERED_SEAS",
+      "maps_compared": 48,
       "match_id": "winter-ffa",
       "mementos_allowed": true,
       "note": "",
@@ -791,19 +828,23 @@ example("lobby-setup", [
           "number": 3,
           "step": "Verify Map: Shattered Seas (shattered-seas-voronoi.js) • Map Size: Tiny (Up to 4 Players) • Game Speed: Online • Age: Antiquity • Crises: no Antiquity plague • Turn Timer: Dynamic (Competitive Standard)."
         },
-        {"number": 4, "step": "Verify deterministic seeds in Advanced Setup -> Map Seed: 1227065809 | Game Seed: 1382964115."},
+        {"number": 4, "step": "Verify deterministic seeds in Advanced Setup -> Map Seed: 1917482735 | Game Seed: 1382964115."},
         {"number": 5, "step": "Antiquity Sea Check: Connected (0 Deep Ocean splits across 4 players)."},
         {
           "number": 6,
-          "step": "Slot 1 (<@Ann>): Ashoka, World Conqueror + Han (LEADER_ASHOKA_ALT / CIVILIZATION_HAN) • Mementos: All-T'oqapu Tunic / Altar Set • Steam: AnnTheGreat (76561190000000001)."
+          "step": "Fair Starts: Slight Edge, 9% between the best and the worst. Of 48 maps, this one is the most equal for these leaders and civilizations, with the land for the next settlements included."
         },
         {
           "number": 7,
+          "step": "Slot 1 (<@Ann>): Ashoka, World Conqueror + Han (LEADER_ASHOKA_ALT / CIVILIZATION_HAN) • Mementos: All-T'oqapu Tunic / Altar Set • Steam: AnnTheGreat (76561190000000001)."
+        },
+        {
+          "number": 8,
           "step": "Slot 2 (<@Ben>): Benjamin Franklin + Mississippian (LEADER_BENJAMIN_FRANKLIN / CIVILIZATION_MISSISSIPPIAN) • Mementos: All-T'oqapu Tunic / Altar Set."
         },
-        {"number": 8, "step": "Slot 3 (<@Cleo>): Augustus + Heian (LEADER_AUGUSTUS / CIVILIZATION_HEIAN) • Mementos: All-T'oqapu Tunic / Altar Set."},
+        {"number": 9, "step": "Slot 3 (<@Cleo>): Augustus + Heian (LEADER_AUGUSTUS / CIVILIZATION_HEIAN) • Mementos: All-T'oqapu Tunic / Altar Set."},
         {
-          "number": 9,
+          "number": 10,
           "step": "Slot 4 (<@Dan>): Yi Sun-sin + Babylonian (LEADER_YI_SUN_SIN / CIVILIZATION_BABYLON) • Mementos: All-T'oqapu Tunic / Altar Set • Steam: 76561190000000004."
         }
       ],
@@ -817,6 +858,8 @@ example("lobby-setup", [
     "data": {
       "age": "Antiquity",
       "age_tag": "AGE_ANTIQUITY",
+      "balance": "Uneven",
+      "balance_gap": 28,
       "code": "3B1FB6",
       "custom_map": false,
       "file": "civ7-seed-48213-ffa.Civ7Cfg",
@@ -832,6 +875,7 @@ example("lobby-setup", [
       "map_script": "pangaea-voronoi.js",
       "map_seed": 48213,
       "map_tag": "MAP_PANGEA",
+      "maps_compared": 0,
       "match_id": "seed-48213",
       "mementos_allowed": true,
       "note": "",

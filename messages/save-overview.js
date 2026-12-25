@@ -59,8 +59,8 @@ message("save-overview", {
     "grid": {
       "text": "**Map Grid:** `{width}x{height}` • Land `{land}` (Flat `{flat}` / Hill `{hills}` / Mtn `{mountains}` / NavRiver `{river_tiles}`) • Coast `{coast}` • Ocean `{ocean}` • Continents `{continents}` • Rivers `{rivers}`\n"
     },
-    "balance": {"text": "**Start Balance:** {start_scores} • **{balance}** (Δ {balance_gap})\n"},
-    "start_scores": {"text": "P{number} `{score}`", "between": " | "},
+    "balance": {"text": "**Start Balance (start + land):** {start_scores} • **{balance}** ({balance_gap}% apart)\n"},
+    "start_scores": {"text": "P{number} `{score}` + `{land}`", "between": " | "},
     "empires": {"text": "**Empires (`{city_count}` Cities, `{unit_count}` Units):** {treasuries}\n"},
     "treasuries": {"text": "S{slot}{empire}: `{gold}`G `{influence}`I {cities}C/{units}U", "between": " • "},
     "empire": {"text": "({empire})"},

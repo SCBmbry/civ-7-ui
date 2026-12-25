@@ -9,9 +9,9 @@ message("lobby-setup", {
     {"title": "Lobby Summary", "text": "**Status:** {ready}\n**Lobby Name:** `{lobby_name}`\n**Join Code:** `{code}` • **Game GUID:** `{game_id}`"},
     {
       "title": "Game & Map Rules",
-      "text": "**Map:** {custom_map}\n**Size:** {size} (`{size_tag}`){sea_level} • **Antiquity Sea:** {sea}\n**Speed:** {speed} (`{speed_tag}`) • **Active Age:** {age} (`{age_tag}`)\n**Turn Timer:** {timer} • **Mementos:** {mementos_allowed}\n**Time-Tested Mode:** {time_tested}"
+      "text": "**Map:** {custom_map}\n**Size:** {size} (`{size_tag}`){sea_level} • **Antiquity Sea:** {sea}{balance}\n**Speed:** {speed} (`{speed_tag}`) • **Active Age:** {age} (`{age_tag}`)\n**Turn Timer:** {timer} • **Mementos:** {mementos_allowed}\n**Time-Tested Mode:** {time_tested}"
     },
-    {"title": "{seeds_in_save}", "text": "```text\nMap Random Seed : {map_seed}\nGame Random Seed: {game_seed}\n```"},
+    {"title": "{seeds_in_save}", "text": "```text\nMap Random Seed : {map_seed}\nGame Random Seed: {game_seed}\n```", "if": "map_seed"},
     {"title": "Player Slots", "text": "{slots}"},
     {"title": "Host Checklist", "text": "{steps}"}
   ],
@@ -26,10 +26,12 @@ message("lobby-setup", {
       }
     },
     "game": {"cases": {"series": "Bo3 Game {game_number}", "ffa": "Free-For-All", "custom": "Custom Lobby"}},
-    "ready": {"text": "Ready to Host", "none": "Draft In Progress (Seeds & Pools Ready)"},
+    "ready": {"text": "Ready to Host", "none": "Draft In Progress"},
     "custom_map": {"text": "Custom map{map_name}, made from {map} (`{map_script}`)", "none": "{map} (`{map_tag}` / `{map_script}`)"},
     "map_name": {"text": " \"{map_name}\""},
     "sea_level": {"text": " • **Sea Level:** {sea_level}"},
+    "balance": {"text": "\n**Starts:** {balance} ({balance_gap}% apart{maps_compared})"},
+    "maps_compared": {"text": ", the most equal of {maps_compared} maps"},
     "mementos_allowed": {"text": "Enabled", "none": "Disabled"},
     "time_tested": {"text": "Enabled (**Time-Tested Cross-Age Start**)", "none": "Standard Antiquity Start"},
     "seeds_in_save": {"text": "RNG Seeds (Already in the Save)", "none": "Deterministic RNG Seeds (Copy into Advanced Setup)"},
@@ -50,6 +52,7 @@ message("lobby-setup", {
     "steps": {"text": "{number}. {step}", "between": "\n"},
     "how_to_load": {
       "cases": {
+        "no_map": "The files come with the map, once every pick is in ({version})",
         "config": "Load {file} twice in Multiplayer -> Create Game -> Load Configuration to lock in player count ({version})",
         "save": "Host from {file} with Multiplayer -> Load Game ({version})",
         "lakes": "Host from {file} via Multiplayer -> Load Game — Lakes is a custom script (.Civ7Cfg would generate Pangaea) ({version})"

@@ -18,7 +18,7 @@ example("save-overview", [
       "last_turn": 112,
       "live_state": {
         "balance": "Slight Edge",
-        "balance_gap": 50,
+        "balance_gap": 23,
         "diplomacy": {"alliances": 1, "friendships": 1, "met": 14, "pacts": 1, "wars": 1},
         "effects": {"active": 602, "definitions": 5120, "instances": 733, "objects": 410, "requirement_sets": 96},
         "empires": {
@@ -47,7 +47,12 @@ example("save-overview", [
           "wraps_x": true,
           "wraps_y": false
         },
-        "start_scores": [{"number": 1, "score": 299}, {"number": 2, "score": 312}, {"number": 3, "score": 277}, {"number": 4, "score": 262}]
+        "start_scores": [
+          {"land": 1093, "number": 1, "score": 299},
+          {"land": 1400, "number": 2, "score": 312},
+          {"land": 1291, "number": 3, "score": 277},
+          {"land": 1369, "number": 4, "score": 262}
+        ]
       },
       "lobby": "Winter Cup, game 1",
       "map": "Continents Plus",
@@ -426,7 +431,7 @@ example("save-overview", [
       "last_turn": 112,
       "live_state": {
         "balance": "Slight Edge",
-        "balance_gap": 50,
+        "balance_gap": 23,
         "diplomacy": {"alliances": 1, "friendships": 1, "met": 14, "pacts": 1, "wars": 1},
         "effects": {"active": 602, "definitions": 5120, "instances": 733, "objects": 410, "requirement_sets": 96},
         "empires": {
@@ -455,7 +460,12 @@ example("save-overview", [
           "wraps_x": true,
           "wraps_y": false
         },
-        "start_scores": [{"number": 1, "score": 299}, {"number": 2, "score": 312}, {"number": 3, "score": 277}, {"number": 4, "score": 262}]
+        "start_scores": [
+          {"land": 1093, "number": 1, "score": 299},
+          {"land": 1400, "number": 2, "score": 312},
+          {"land": 1291, "number": 3, "score": 277},
+          {"land": 1369, "number": 4, "score": 262}
+        ]
       },
       "lobby": "Winter Cup, game 1",
       "map": "Continents Plus",
@@ -834,7 +844,7 @@ example("save-overview", [
       "last_turn": 112,
       "live_state": {
         "balance": "Slight Edge",
-        "balance_gap": 50,
+        "balance_gap": 23,
         "diplomacy": {"alliances": 1, "friendships": 1, "met": 14, "pacts": 1, "wars": 1},
         "effects": {"active": 602, "definitions": 5120, "instances": 733, "objects": 410, "requirement_sets": 96},
         "empires": {
@@ -863,7 +873,12 @@ example("save-overview", [
           "wraps_x": true,
           "wraps_y": false
         },
-        "start_scores": [{"number": 1, "score": 299}, {"number": 2, "score": 312}, {"number": 3, "score": 277}, {"number": 4, "score": 262}]
+        "start_scores": [
+          {"land": 1093, "number": 1, "score": 299},
+          {"land": 1400, "number": 2, "score": 312},
+          {"land": 1291, "number": 3, "score": 277},
+          {"land": 1369, "number": 4, "score": 262}
+        ]
       },
       "lobby": "Winter Cup, game 1",
       "map": "Continents Plus",
@@ -1297,7 +1312,7 @@ example("save-overview", [
       "last_turn": 112,
       "live_state": {
         "balance": "Slight Edge",
-        "balance_gap": 50,
+        "balance_gap": 23,
         "diplomacy": {"alliances": 1, "friendships": 1, "met": 14, "pacts": 1, "wars": 1},
         "effects": {"active": 602, "definitions": 5120, "instances": 733, "objects": 410, "requirement_sets": 96},
         "empires": {
@@ -1326,7 +1341,12 @@ example("save-overview", [
           "wraps_x": true,
           "wraps_y": false
         },
-        "start_scores": [{"number": 1, "score": 299}, {"number": 2, "score": 312}, {"number": 3, "score": 277}, {"number": 4, "score": 262}]
+        "start_scores": [
+          {"land": 1093, "number": 1, "score": 299},
+          {"land": 1400, "number": 2, "score": 312},
+          {"land": 1291, "number": 3, "score": 277},
+          {"land": 1369, "number": 4, "score": 262}
+        ]
       },
       "lobby": "Winter Cup, game 1",
       "map": "Continents Plus",

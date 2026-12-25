@@ -996,13 +996,14 @@ example("match", [
       "game": 1,
       "latest_save": null,
       "lobby": {
+        "fair_starts": {"balance": "Balanced", "balance_gap": 3, "maps_compared": 48},
         "game_seed": 2109111386,
         "lobby_age": "Antiquity",
         "lobby_code": "E60461",
         "lobby_map": "Conts",
         "lobby_size": "Tiny (60x38, same landmass)",
         "lobby_speed": "Online",
-        "map_seed": 657557760,
+        "map_seed": 1063554012,
         "slots": [
           {
             "civ": "Heian",
@@ -1200,13 +1201,14 @@ example("match", [
       "game": 1,
       "latest_save": null,
       "lobby": {
+        "fair_starts": {"balance": "Balanced", "balance_gap": 3, "maps_compared": 48},
         "game_seed": 2109111386,
         "lobby_age": "Antiquity",
         "lobby_code": "E60461",
         "lobby_map": "Conts",
         "lobby_size": "Tiny (60x38, same landmass)",
         "lobby_speed": "Online",
-        "map_seed": 657557760,
+        "map_seed": 1063554012,
         "slots": [
           {
             "civ": "Heian",
@@ -1391,13 +1393,14 @@ example("match", [
       "game": 1,
       "latest_save": null,
       "lobby": {
+        "fair_starts": {"balance": "Balanced", "balance_gap": 3, "maps_compared": 48},
         "game_seed": 2109111386,
         "lobby_age": "Antiquity",
         "lobby_code": "E60461",
         "lobby_map": "Conts",
         "lobby_size": "Tiny (60x38, same landmass)",
         "lobby_speed": "Online",
-        "map_seed": 657557760,
+        "map_seed": 1063554012,
         "slots": [
           {
             "civ": "Heian",
@@ -1591,13 +1594,14 @@ example("match", [
       "game": 1,
       "latest_save": null,
       "lobby": {
+        "fair_starts": {"balance": "Balanced", "balance_gap": 3, "maps_compared": 48},
         "game_seed": 2109111386,
         "lobby_age": "Exploration",
         "lobby_code": "E60461",
         "lobby_map": "Conts",
         "lobby_size": "Tiny (60x38, same landmass)",
         "lobby_speed": "Online",
-        "map_seed": 657557760,
+        "map_seed": 1063554012,
         "slots": [
           {
             "civ": "Heian",
@@ -1793,13 +1797,14 @@ example("match", [
       "game": 1,
       "latest_save": null,
       "lobby": {
+        "fair_starts": {"balance": "Balanced", "balance_gap": 3, "maps_compared": 48},
         "game_seed": 2109111386,
         "lobby_age": "Exploration",
         "lobby_code": "E60461",
         "lobby_map": "Conts",
         "lobby_size": "Tiny (60x38, same landmass)",
         "lobby_speed": "Online",
-        "map_seed": 657557760,
+        "map_seed": 1063554012,
         "slots": [
           {
             "civ": "Heian",
@@ -1993,13 +1998,14 @@ example("match", [
       "game": 1,
       "latest_save": null,
       "lobby": {
+        "fair_starts": {"balance": "Balanced", "balance_gap": 3, "maps_compared": 48},
         "game_seed": 2109111386,
         "lobby_age": "Exploration",
         "lobby_code": "E60461",
         "lobby_map": "Conts",
         "lobby_size": "Tiny (60x38, same landmass)",
         "lobby_speed": "Online",
-        "map_seed": 657557760,
+        "map_seed": 1063554012,
         "slots": [
           {
             "civ": "Heian",
@@ -2204,13 +2210,14 @@ example("match", [
         "turn": 112
       },
       "lobby": {
+        "fair_starts": {"balance": "Balanced", "balance_gap": 3, "maps_compared": 48},
         "game_seed": 2109111386,
         "lobby_age": "Exploration",
         "lobby_code": "E60461",
         "lobby_map": "Conts",
         "lobby_size": "Tiny (60x38, same landmass)",
         "lobby_speed": "Online",
-        "map_seed": 657557760,
+        "map_seed": 1063554012,
         "slots": [
           {
             "civ": "Sengoku",
@@ -2414,13 +2421,14 @@ example("match", [
         "turn": 112
       },
       "lobby": {
+        "fair_starts": {"balance": "Balanced", "balance_gap": 3, "maps_compared": 48},
         "game_seed": 2109111386,
         "lobby_age": "Modern",
         "lobby_code": "E60461",
         "lobby_map": "Conts",
         "lobby_size": "Tiny (60x38, same landmass)",
         "lobby_speed": "Online",
-        "map_seed": 657557760,
+        "map_seed": 1063554012,
         "slots": [
           {
             "civ": "Sengoku",
@@ -2625,13 +2633,14 @@ example("match", [
         "turn": 112
       },
       "lobby": {
+        "fair_starts": {"balance": "Balanced", "balance_gap": 3, "maps_compared": 48},
         "game_seed": 2109111386,
         "lobby_age": "Modern",
         "lobby_code": "E60461",
         "lobby_map": "Conts",
         "lobby_size": "Tiny (60x38, same landmass)",
         "lobby_speed": "Online",
-        "map_seed": 657557760,
+        "map_seed": 1063554012,
         "slots": [
           {
             "civ": "Sengoku",
@@ -2840,13 +2849,14 @@ example("match", [
         "turn": 112
       },
       "lobby": {
+        "fair_starts": {"balance": "Balanced", "balance_gap": 3, "maps_compared": 48},
         "game_seed": 2109111386,
         "lobby_age": "Modern",
         "lobby_code": "E60461",
         "lobby_map": "Conts",
         "lobby_size": "Tiny (60x38, same landmass)",
         "lobby_speed": "Online",
-        "map_seed": 657557760,
+        "map_seed": 1063554012,
         "slots": [
           {
             "civ": "Meiji Japanese",
@@ -3068,13 +3078,14 @@ example("match", [
         "turn": 112
       },
       "lobby": {
+        "fair_starts": {"balance": "Balanced", "balance_gap": 3, "maps_compared": 48},
         "game_seed": 2109111386,
         "lobby_age": "Modern",
         "lobby_code": "E60461",
         "lobby_map": "Conts",
         "lobby_size": "Tiny (60x38, same landmass)",
         "lobby_speed": "Online",
-        "map_seed": 657557760,
+        "map_seed": 1063554012,
         "slots": [
           {
             "civ": "Meiji Japanese",
@@ -3287,13 +3298,14 @@ example("match", [
       "game": 2,
       "latest_save": null,
       "lobby": {
+        "fair_starts": {"balance": "Balanced", "balance_gap": 1, "maps_compared": 48},
         "game_seed": 1071674878,
         "lobby_age": "Antiquity",
         "lobby_code": "76C561",
         "lobby_map": "Donut",
         "lobby_size": "Tiny (Up to 4 Players)",
         "lobby_speed": "Online",
-        "map_seed": 2087713833,
+        "map_seed": 1637111290,
         "slots": [
           {
             "civ": "Egyptian",
@@ -3497,13 +3509,14 @@ example("match", [
       "game": 3,
       "latest_save": null,
       "lobby": {
+        "fair_starts": {"balance": "Balanced", "balance_gap": 1, "maps_compared": 48},
         "game_seed": 81915358,
         "lobby_age": "Modern",
         "lobby_code": "D54C31",
         "lobby_map": "Terra",
         "lobby_size": "Tiny (60x38, same landmass)",
         "lobby_speed": "Online",
-        "map_seed": 1145078194,
+        "map_seed": 465701610,
         "slots": [
           {
             "civ": "Bugandan",
@@ -3720,13 +3733,14 @@ example("match", [
       "game": 1,
       "latest_save": null,
       "lobby": {
+        "fair_starts": {"balance": "Balanced", "balance_gap": 3, "maps_compared": 48},
         "game_seed": 2109111386,
         "lobby_age": "Antiquity",
         "lobby_code": "E60461",
         "lobby_map": "Conts",
         "lobby_size": "Tiny (60x38, same landmass)",
         "lobby_speed": "Online",
-        "map_seed": 657557760,
+        "map_seed": 1063554012,
         "slots": [
           {
             "civ": "Heian",
@@ -3915,13 +3929,14 @@ example("match", [
       "game": 1,
       "latest_save": null,
       "lobby": {
+        "fair_starts": {"balance": "Balanced", "balance_gap": 3, "maps_compared": 48},
         "game_seed": 2109111386,
         "lobby_age": "Antiquity",
         "lobby_code": "E60461",
         "lobby_map": "Conts",
         "lobby_size": "Tiny (60x38, same landmass)",
         "lobby_speed": "Online",
-        "map_seed": 657557760,
+        "map_seed": 1063554012,
         "slots": [
           {
             "civ": "Heian",
@@ -4469,13 +4484,14 @@ example("match", [
       "game": 1,
       "latest_save": null,
       "lobby": {
+        "fair_starts": {"balance": "Uneven", "balance_gap": 25, "maps_compared": 48},
         "game_seed": 1382964115,
         "lobby_age": "Modern",
         "lobby_code": "DC1BD8",
         "lobby_map": "Shattered Seas",
         "lobby_size": "Tiny (Up to 4 Players)",
         "lobby_speed": "Online",
-        "map_seed": 1227065809,
+        "map_seed": 1917482735,
         "slots": [
           {
             "civ": "Joseon",
@@ -4818,13 +4834,14 @@ example("match", [
         "turn": 154
       },
       "lobby": {
+        "fair_starts": {"balance": "Uneven", "balance_gap": 25, "maps_compared": 48},
         "game_seed": 1382964115,
         "lobby_age": "Modern",
         "lobby_code": "DC1BD8",
         "lobby_map": "Shattered Seas",
         "lobby_size": "Tiny (Up to 4 Players)",
         "lobby_speed": "Online",
-        "map_seed": 1227065809,
+        "map_seed": 1917482735,
         "slots": [
           {
             "civ": "Joseon",
@@ -5164,13 +5181,14 @@ example("match", [
         "turn": 154
       },
       "lobby": {
+        "fair_starts": {"balance": "Uneven", "balance_gap": 25, "maps_compared": 48},
         "game_seed": 1382964115,
         "lobby_age": "Modern",
         "lobby_code": "DC1BD8",
         "lobby_map": "Shattered Seas",
         "lobby_size": "Tiny (Up to 4 Players)",
         "lobby_speed": "Online",
-        "map_seed": 1227065809,
+        "map_seed": 1917482735,
         "slots": [
           {
             "civ": "Joseon",
@@ -5821,13 +5839,14 @@ example("match", [
       "game": 1,
       "latest_save": null,
       "lobby": {
+        "fair_starts": {"balance": "Balanced", "balance_gap": 5, "maps_compared": 48},
         "game_seed": 1175308610,
         "lobby_age": "Antiquity",
         "lobby_code": "964899",
         "lobby_map": "Conts",
         "lobby_size": "Tiny (Up to 4 Players)",
         "lobby_speed": "Online",
-        "map_seed": 1895227565,
+        "map_seed": 1744948393,
         "slots": [
           {
             "civ": "Han",
