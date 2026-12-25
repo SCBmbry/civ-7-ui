@@ -19,6 +19,7 @@ message("save-rules", {
     "created": {"text": "{created}", "none": "-"},
     "saved": {"text": "{saved}", "none": "-"},
     "map_script": {"text": "{map_script}", "none": "-"},
+    "sea_level": {"text": "{sea_level}"},
     "settings": {"text": "\nOther Settings: {settings}"}
   }
 });

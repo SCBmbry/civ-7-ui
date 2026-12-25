@@ -28,6 +28,7 @@ message("save-overview", {
     "lobby": {"text": "Lobby: `{lobby}`\n"},
     "map_known": {"text": "Map: **{map}{map_script}**\n"},
     "map_script": {"text": " (`{map_script}`)"},
+    "sea_level": {"text": "{sea_level}"},
     "seeds_known": {"text": "\nSea: `{sea_level}` | MapSeed: `{map_seed}` | GameSeed: `{game_seed}`"},
     "options_known": {
       "text": "\nMementos: `{mementos_allowed}` | AgeLen: `{age_length}` | Transition: `{transition}` | Timer: `{timer_base}s+{timer_turn}s`{settings}"
